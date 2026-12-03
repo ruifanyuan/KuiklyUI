@@ -1,0 +1,9 @@
+# Offline builds: CMake invokes `cargo build --offline`. Dependencies are
+# vendored under vendor/; after changing Cargo.toml run `cargo vendor vendor`
+# and commit the result together with Cargo.lock.
+
+[source.crates-io]
+replace-with = "vendored-sources"
+
+[source.vendored-sources]
+directory = "vendor"

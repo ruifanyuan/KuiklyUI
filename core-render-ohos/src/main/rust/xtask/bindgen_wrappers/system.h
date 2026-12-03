@@ -1,0 +1,7 @@
+#include "BasicServicesKit/oh_commonevent.h"
+#include "database/preferences/oh_preferences.h"
+#include "database/preferences/oh_preferences_err_code.h"
+#include "native_vsync/native_vsync.h"
+#include "filemanagement/file_uri/oh_file_uri.h"
+#include "hidebug/hidebug.h"
+#include "deviceinfo.h"

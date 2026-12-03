@@ -1,0 +1,6 @@
+#include "multimedia/image_framework/image/pixelmap_native.h"
+#include "multimedia/image_framework/image/image_common.h"
+#include "multimedia/image_framework/image/image_native.h"
+#include "multimedia/image_framework/image/image_packer_native.h"
+#include "multimedia/image_framework/image_packer_mdk.h"
+#include "multimedia/image_framework/image_pixel_map_mdk.h"

@@ -52,6 +52,7 @@ proto/**/*.kt
 
 ## Profiler / tool logs
 /logs/
+/core-render-ohos/src/main/logs/
 /iosApp/logs/
 /.claude-internal
 /.cursor/
