@@ -34,11 +34,12 @@ pub const ACTION_UPDATE: i32 = ArkUI_GestureEventActionType_GESTURE_EVENT_ACTION
 pub const ACTION_END: i32 = ArkUI_GestureEventActionType_GESTURE_EVENT_ACTION_END as i32;
 pub const ACTION_CANCEL: i32 = ArkUI_GestureEventActionType_GESTURE_EVENT_ACTION_CANCEL as i32;
 
-/// Touch actions (`UI_TOUCH_EVENT_ACTION_*`).
-pub const TOUCH_DOWN: i32 = 0;
-pub const TOUCH_UP: i32 = 1;
+/// Touch actions (`UI_TOUCH_EVENT_ACTION_*`, arkui/ui_input_event.h: the
+/// anonymous enum starts at CANCEL, not DOWN).
+pub const TOUCH_CANCEL: i32 = 0;
+pub const TOUCH_DOWN: i32 = 1;
 pub const TOUCH_MOVE: i32 = 2;
-pub const TOUCH_CANCEL: i32 = 3;
+pub const TOUCH_UP: i32 = 3;
 
 /// `KRGestureEventType`.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Hash)]

@@ -420,9 +420,25 @@ impl<'a> JsonRef<'a> {
         ok.then_some((a, b))
     }
 
+    /// `KRRenderValue::toBool()`: a bool as written, a number (or a
+    /// numeric string) as `!= 0` (Kotlin sends `scrollEnabled = 1`,
+    /// `touchEnable = 0`, ...), anything else yields `default`.
+    /// `KRJSONGetBool` alone answers `default` for every non-bool, which
+    /// silently turned numeric flags off.
     pub fn to_bool(self, default: bool) -> bool {
-        unsafe { KRJSONGetBool(self.raw, default) }
+        match self.ty() {
+            JsonType::Bool => unsafe { KRJSONGetBool(self.raw, default) },
+            JsonType::Int | JsonType::Double | JsonType::Float | JsonType::Long | JsonType::Uint => {
+                self.to_double(0.0) != 0.0
+            }
+            JsonType::String | JsonType::Utf16String => self
+                .as_str()
+                .and_then(|s| s.trim().parse::<f64>().ok())
+                .is_some_and(|d| d != 0.0),
+            _ => default,
+        }
     }
+
     pub fn to_int(self, default: i64) -> i64 {
         unsafe { KRJSONGetInt(self.raw, default) }
     }
@@ -615,6 +631,18 @@ mod tests {
         assert_eq!(retained.opaque_parts(), Some((a, b)));
         assert!(!Json::null().is_opaque());
         assert!(Json::parse("1").unwrap().opaque_parts().is_none());
+    }
+
+    #[test]
+    fn to_bool_follows_render_value_semantics() {
+        let v = Json::parse(r#"{"on":1,"off":0,"neg":-2,"f":0.5,"t":true,"n":null,"s":"x"}"#).unwrap();
+        assert!(v.as_ref().get("on").unwrap().to_bool(false));
+        assert!(!v.as_ref().get("off").unwrap().to_bool(true));
+        assert!(v.as_ref().get("neg").unwrap().to_bool(false));
+        assert!(v.as_ref().get("f").unwrap().to_bool(false));
+        assert!(v.as_ref().get("t").unwrap().to_bool(false));
+        assert!(v.as_ref().get("n").unwrap().to_bool(true));
+        assert!(!v.as_ref().get("s").unwrap().to_bool(true));
     }
 
     #[test]

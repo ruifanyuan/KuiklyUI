@@ -684,9 +684,11 @@ impl KRView {
         };
         let pressed = resolve_pressed_states(is_cancel, action_type, pointer_count, changed_index);
         let container = self.base.root().map_or(Point::default(), |r| r.root_node_position_in_window());
-        let mut touches = Json::array();
-        let mut first_touch = Json::object();
-        for i in 0..pointer_count {
+        // `Json` objects are reference-counted handles: a map put into two
+        // places is shared, not copied. The first touch map and the
+        // `touches` entry for it are therefore built as two objects, like
+        // the C++ `KRRenderValueMap` copies.
+        let mut fill_touch = |touch: &mut Json, i: i32| {
             // SAFETY: `input` is live; `i` is within the pointer count.
             let (x, y, wx, wy, pointer_id, _time) = unsafe {
                 (
@@ -698,7 +700,6 @@ impl KRView {
                     OH_ArkUI_UIInputEvent_GetEventTime(input),
                 )
             };
-            let mut touch = Json::object();
             touch.object_put("x", &Json::float(x));
             touch.object_put("y", &Json::float(y));
             touch.object_put("pageX", &Json::float(wx - container.x));
@@ -707,19 +708,15 @@ impl KRView {
             if let Some(pressed) = &pressed {
                 touch.object_put("pressed", &Json::bool_(pressed[i as usize]));
             }
-            if i == 0 {
-                first_touch = touch;
-            } else {
-                touches.array_append(&touch);
-            }
-        }
-        // `touches` starts with the first touch.
+        };
+        let mut first_touch = Json::object();
+        fill_touch(&mut first_touch, 0);
+        // `touches` holds every pointer, the first one included.
         let mut all = Json::array();
-        all.array_append(&first_touch);
-        for i in 1..touches.as_ref().size() {
-            if let Some(t) = touches.as_ref().at(i) {
-                all.array_append(&t.retain());
-            }
+        for i in 0..pointer_count {
+            let mut touch = Json::object();
+            fill_touch(&mut touch, i);
+            all.array_append(&touch);
         }
         first_touch.object_put("touches", &all);
         first_touch.object_put("action", &Json::string(action));

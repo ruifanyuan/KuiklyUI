@@ -60,6 +60,11 @@ pub trait ViewHooks: Send + Sync {
     /// `ToSetBaseProp` tail: the base props handler's verdict
     /// (`KRForwardArkTSView::ToSetBaseProp` forwards background props).
     fn did_set_base_prop(&self, key: &str, value: Arg<'_>, handled: bool) {}
+    /// A C++ `ToSetProp` override that swallows a key before the base props
+    /// handler sees it (`KRGradientRichTextView` drops `backgroundImage`).
+    fn intercept_prop_before_base(&self, _key: &str) -> bool {
+        false
+    }
     /// `ResetProp`.
     fn reset_prop(&self, key: &str) -> bool {
         false

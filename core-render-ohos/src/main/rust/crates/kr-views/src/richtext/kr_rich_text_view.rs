@@ -1209,6 +1209,12 @@ impl ViewHooks for KRRichTextView {
         false
     }
 
+    /// `KRGradientRichTextView::ToSetProp` returns before the base class,
+    /// so the gradient must not reach the background props handler.
+    fn intercept_prop_before_base(&self, key: &str) -> bool {
+        self.gradient && key == "backgroundImage"
+    }
+
     fn wrap_event_callback(&self, key: &str, callback: RenderCallback) -> RenderCallback {
         if key != PROP_CLICK && key != PROP_LONG_PRESS {
             return callback;

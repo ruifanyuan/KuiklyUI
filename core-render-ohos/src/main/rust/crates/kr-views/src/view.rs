@@ -482,7 +482,8 @@ impl ViewBase {
         let mut handled = false;
         if let Some(props) = self.props.get() {
             let is_frame = key == crate::props::FRAME;
-            if !(is_frame && self.hooks().is_some_and(|h| h.custom_set_view_frame())) {
+            let skipped = self.hooks().is_some_and(|h| h.intercept_prop_before_base(key));
+            if !skipped && !(is_frame && self.hooks().is_some_and(|h| h.custom_set_view_frame())) {
                 handled = props.set_prop(key, value, event.clone());
                 if let Some(hooks) = self.hooks() {
                     hooks.did_set_base_prop(key, value, handled);
