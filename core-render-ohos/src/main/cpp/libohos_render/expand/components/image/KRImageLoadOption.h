@@ -21,7 +21,7 @@
 #include <resourcemanager/ohresmgr.h>
 #include <string>
 
-#include "libohos_render/foundation/KRCommon.h"
+#include "libohos_render/foundation/type/KRRenderValue.h"
 
 enum class KRImageSrcType {
     kImageSrcTypeUnknown = 0,

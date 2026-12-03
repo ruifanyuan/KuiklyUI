@@ -130,6 +130,17 @@ KUIKLY_EXPORT size_t KRDecodeUTF8Into(
 /** Borrowed binary data valid while `value` is retained; NULL on mismatch. */
 KUIKLY_EXPORT const uint8_t *KRJSONGetBytes(KRJSON value, size_t *out_len);
 
+// ---- opaque (kTagExt) boxes: NAPI {env, value} sidecars (PixelMap / drawable) ----
+/**
+ * OWNED box holding two opaque pointers (never dereferenced by KRJSON).
+ * `KRJSONGetType` reports KRJSON_NULL for it; test with KRJSONIsOpaque.
+ */
+KUIKLY_EXPORT KRJSON KRJSONNewOpaque(const void *a, const void *b);
+/** BORROWED pointers valid while `value` is retained; false unless `value` is an opaque box. */
+KUIKLY_EXPORT bool KRJSONGetOpaque(KRJSON value, const void **a, const void **b);
+/** True only for an opaque box (KRJSON_INVALID is not one). */
+KUIKLY_EXPORT bool KRJSONIsOpaque(KRJSON value);
+
 /**
  * Deep equality. The same word is equal. KRJSON_INVALID equals only itself
  * (not JSON null). UTF-8 and UTF-16 strings compare as Unicode. Objects compare

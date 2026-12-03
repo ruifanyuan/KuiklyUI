@@ -1,0 +1,15 @@
+[package]
+name = "kr-views"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+kr-ffi.workspace = true
+kr-json.workspace = true
+kr-util.workspace = true
+kr-thread.workspace = true
+kr-core.workspace = true
+kr-modules.workspace = true
+kr-apng.workspace = true
+kr-codec.workspace = true
+libc = "0.2"

@@ -1,0 +1,7 @@
+[package]
+name = "kr-thread"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+kr-ffi.workspace = true

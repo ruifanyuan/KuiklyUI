@@ -1,0 +1,312 @@
+> hvigor [32mFinished :entry:kuikly_pull_ohos_product... after 2 ms [39m
+> hvigor [33mWARN: The project has not explicitly set the 'targetSdkVersion' version at build-profile.json5. It is recommended to configure it. Reference: https://developer.huawei.com/consumer/en/doc/harmonyos-guides/ide-hvigor-build-profile-app#section45865492619[39m
+> hvigor [32mUP-TO-DATE :render:default@PreBuild...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@PreBuild...  [39m
+> hvigor [32mUP-TO-DATE :render:default@CreateHarBuildProfile...  [39m
+> hvigor [32mFinished :render:default@ConfigureCmake... after 5 ms [39m
+> hvigor [32mUP-TO-DATE :render:default@MergeProfile...  [39m
+> hvigor [32mFinished :entry:default@CreateModuleInfo... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@GenerateMetadata...  [39m
+> hvigor [32mFinished :entry:default@PreCheckSyscap... after 1 ms [39m
+> hvigor [32mFinished :entry:default@GeneratePkgSdkInfo... after 1 ms [39m
+> hvigor [32mFinished :entry:default@ProcessIntegratedHsp... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@CreateBuildProfile...  [39m
+> hvigor [32mFinished :render:default@BuildNativeWithCmake... after 5 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@MergeProfile...  [39m
+> hvigor [32mFinished :entry:default@SyscapTransform... after 6 ms [39m
+> hvigor [32mFinished :entry:default@ConfigureCmake... after 15 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@MakePackInfo...  [39m
+> hvigor [32mFinished :entry:default@BuildNativeWithCmake... after 3 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@GeneratePkgContextInfo...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@ProcessProfile...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@ProcessRouterMap...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@ProcessShareConfig...  [39m
+> hvigor [32mFinished :entry:default@ProcessStartupConfig... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@ProcessResource...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@GenerateLoaderJson...  [39m
+> hvigor [33mWARN: Warning: 'page_show' conflict, first declared.
+at /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/resources/base/element/string.json
+but declared again.
+at /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/oh_modules/.ohpm/bugly@0.5.1/oh_modules/bugly/src/main/resources/base/element/string.json
+Warning: 'page_show' conflict, first declared.
+at /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/resources/en_US/element/string.json
+but declared again.
+at /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/oh_modules/.ohpm/bugly@0.5.1/oh_modules/bugly/src/main/resources/en_US/element/string.json
+Warning: 'page_show' conflict, first declared.
+at /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/resources/zh_CN/element/string.json
+but declared again.
+at /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/oh_modules/.ohpm/bugly@0.5.1/oh_modules/bugly/src/main/resources/zh_CN/element/string.json
+Warning: 'page_show' conflict, first declared.
+at /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/resources/base/element/string.json
+but declared again.
+at /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/build/default/intermediates/res/default/resource_str/base/element/string.json
+Warning: 'page_show' conflict, first declared.
+at /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/resources/en_US/element/string.json
+but declared again.
+at /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/build/default/intermediates/res/default/resource_str/en_US/element/string.json
+Warning: 'page_show' conflict, first declared.
+at /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/resources/zh_CN/element/string.json
+but declared again.
+at /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/build/default/intermediates/res/default/resource_str/zh_CN/element/string.json
+Warning: 'internet_permission' conflict, first declared.
+at /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/oh_modules/.ohpm/@tencent+libpag@4.4.25/oh_modules/@tencent/libpag/src/main/resources/base/element/string.json
+but declared again.
+at /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/build/default/intermediates/res/default/resource_str/base/element/string.json
+Warning: 'shared_desc' conflict, first declared.
+at /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/oh_modules/.ohpm/@tencent+libpag@4.4.25/oh_modules/@tencent/libpag/src/main/resources/base/element/string.json
+but declared again.
+at /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/build/default/intermediates/res/default/resource_str/base/element/string.json
+[39m
+> hvigor [32mFinished :entry:default@CompileResource... after 80 ms [39m
+kuikly copy assets start
+assets file copy from: /Users/steven/code/KuiklyUI_rust_ohos/demo/src/commonMain/assets
+assets file copy to: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/build/default/intermediates/res/default/resources/resfile
+kuikly copy assets finish
+> hvigor [32mFinished :entry:kuikly_copy_assets... after 14 ms [39m
+> hvigor [32mFinished :entry:default@BuildJS... after 1 ms [39m
+> hvigor [33mWARN: [33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/kuikly/CrashReport/CrashReport.ets:59:57
+ Argument of type 'Context | null' is not assignable to parameter of type 'Context | undefined'.
+  Type 'null' is not assignable to type 'Context | undefined'.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/kuikly/adapters/AppKRPAGAdapter.ets:37:7
+ Type 'PAGViewController | null' is not assignable to type 'PAGViewController | undefined'.
+  Type 'null' is not assignable to type 'PAGViewController | undefined'.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN: For details about ArkTS syntax errors, see FAQs[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/oh_modules/.ohpm/@kuiklybase+knoi@0.0.4/oh_modules/@kuiklybase/knoi/src/main/ets/knoi.ts:1:29
+ Currently module for 'libknoi.so' is not verified. If you're importing napi, its verification will be enabled in later SDK version. Please make sure the corresponding .d.ts file is provided and the napis are correctly declared.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/oh_modules/.ohpm/@kuiklybase+knoi@0.0.4/oh_modules/@kuiklybase/knoi/src/main/ets/SyncFunctionInvoker.ets:9:8
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/oh_modules/.ohpm/@kuiklybase+knoi@0.0.4/oh_modules/@kuiklybase/knoi/src/main/ets/SyncFunctionInvoker.ets:10:12
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/utils/KRPixelMapUtil.ets:25:27
+ 'packing' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/utils/KRPixelMapUtil.ets:40:15
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/utils/KRConvertUtil.ets:65:23
+ 'px2vp' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/utils/KRConvertUtil.ets:65:38
+ 'px2vp' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/KRNativeRenderController.ets:410:43
+ 'px2vp' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/KRNativeRenderController.ets:410:65
+ 'px2vp' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/KRNativeRenderController.ets:725:16
+ 'vp2px' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/KRNativeRenderController.ets:732:9
+ 'px2vp' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/KRNativeRenderController.ets:733:9
+ 'px2vp' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/KRNativeRenderController.ets:740:9
+ 'px2vp' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/KRNativeRenderController.ets:741:9
+ 'px2vp' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/KRNativeRenderController.ets:742:9
+ 'px2vp' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/KRNativeRenderController.ets:743:9
+ 'px2vp' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/KRNativeRenderController.ets:930:40
+ 'px2vp' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/KRNativeRenderController.ets:931:41
+ 'px2vp' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/KRNativeRenderController.ets:962:16
+ 'vp2px' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/KRNativeRenderController.ets:965:22
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/KRNativeRenderController.ets:966:20
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/KRNativeRenderController.ets:996:26
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/KRNativeRenderController.ets:1017:17
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/KRNativeRenderController.ets:1018:17
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/KRNativeRenderController.ets:1019:17
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/KRNativeRenderController.ets:1020:31
+ 'px2vp' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/KRNativeRenderController.ets:1020:51
+ 'px2vp' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/KRNativeRenderController.ets:1020:70
+ 'px2vp' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/KRNativeRenderController.ets:1021:7
+ 'px2vp' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/KRNativeRenderController.ets:1033:31
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/KRNativeRenderController.ets:1033:81
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/KRNativeRenderController.ets:1035:22
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/modules/internal/KRSnapshotModule.ets:53:25
+ 'get' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/modules/internal/KRSnapshotModule.ets:78:31
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/modules/KRNetworkModule.ets:520:23
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/modules/KRRouterModule.ets:69:19
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/modules/KRRouterModule.ets:83:59
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/foundation/KRWindowInfo.ets:29:56
+ 'px2vp' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/foundation/KRWindowInfo.ets:45:28
+ 'px2vp' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/manager/KRNativeManager.ets:77:24
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/core-render-ohos/src/main/ets/KRNativeRender.ets:120:7
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/kuikly/adapters/AppKRRouterAdapter.ets:61:12
+ 'pushUrl' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/kuikly/adapters/AppKRRouterAdapter.ets:61:12
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/kuikly/adapters/AppKRRouterAdapter.ets:71:12
+ 'back' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/entryability/EntryAbility.ets:50:31
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/entryability/EntryAbility.ets:52:24
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/entryability/EntryAbility.ets:55:26
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/entryability/EntryAbility.ets:57:23
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/entryability/EntryAbility.ets:58:27
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/entryability/EntryAbility.ets:73:34
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/entryability/EntryAbility.ets:74:16
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/kuikly/components/KRMyView.ets:59:18
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/kuikly/components/KRMyView.ets:93:16
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/kuikly/modules/KRBridgeModule.ets:163:19
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/kuikly/modules/KRBridgeModule.ets:168:21
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/kuikly/modules/KRBridgeModule.ets:169:21
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/kuikly/modules/KRBridgeModule.ets:177:33
+ 'decodeWithStream' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/kuikly/modules/KRBridgeModule.ets:195:23
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/kuikly/modules/KRBridgeModule.ets:203:28
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/kuikly/modules/KRBridgeModule.ets:243:21
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/kuikly/modules/KRBridgeModule.ets:258:36
+ 'decodeWithStream' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/kuikly/modules/KRBridgeModule.ets:273:19
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/kuikly/adapters/AppKRPAGAdapter.ets:113:22
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/kuikly/adapters/AppKRVideoAdapter.ets:158:20
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/pages/Index.ets:53:27
+ 'getParams' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/pages/Index.ets:57:52
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/pages/Index.ets:69:17
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/pages/Index.ets:117:5
+ 'AlertDialog' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/pages/Index.ets:117:17
+ 'show' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/pages/GestureThrough.ets:34:27
+ 'getParams' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/pages/GestureThrough.ets:103:5
+ 'AlertDialog' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/ets/pages/GestureThrough.ets:103:17
+ 'show' has been deprecated.
+[39m[39m
+[39m
+> hvigor [32mFinished :entry:default@CompileArkTS... after 1 s 672 ms [39m
+> hvigor [32mFinished :render:default@BuildNativeWithNinja... after 23 s 367 ms [39m
+> hvigor [32mFinished :render:default@ProcessLibs... after 55 ms [39m
+> hvigor [32mFinished :render:default@DoNativeStrip... after 7 ms [39m
+> hvigor [32mFinished :entry:default@BuildNativeWithNinja... after 58 ms [39m
+> hvigor [32mFinished :entry:default@ProcessLibs... after 399 ms [39m
+> hvigor [32mFinished :entry:default@DoNativeStrip... after 7 ms [39m
+> hvigor [32mFinished :entry:default@CacheNativeLibs... after 3 ms [39m
+> hvigor [32mFinished :entry:default@GeneratePkgModuleJson... after 1 ms [39m
+> hvigor [32mFinished :entry:default@ProcessCompiledResources... after 1 ms [39m
+> hvigor [32mFinished :entry:default@PackageHap... after 338 ms [39m
+> hvigor [33mWARN: Unexpected source code files packaged in 'entry'. Please remove them if not needed. Reference: https://developer.huawei.com/consumer/en/doc/harmonyos-guides/ide-hvigor-build-profile-app#section03812484215
+If the checking is not needed, you can set buildOption/packOptions/enableSourceCodeCheck to false at file: /Users/steven/code/KuiklyUI_rust_ohos/ohosApp/build-profile.json5
+/Users/steven/code/KuiklyUI_rust_ohos/ohosApp/entry/src/main/resources/base/media/PicResource.ets[39m
+> hvigor [32mFinished :entry:default@PackingCheck... after 3 ms [39m
+> hvigor [32mFinished :entry:default@SignHap... after 1 s 716 ms [39m
+> hvigor [32mFinished :entry:default@CollectDebugSymbol... after 1 ms [39m
+> hvigor [32mFinished :entry:assembleHap... after 1 ms [39m
+> hvigor [32mBUILD SUCCESSFUL in 27 s 225 ms [39m
+EXIT:0

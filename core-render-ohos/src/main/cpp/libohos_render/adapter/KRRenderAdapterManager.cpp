@@ -15,30 +15,9 @@
 
 #include "libohos_render/adapter/KRRenderAdapterManager.h"
 
-#include <sys/stat.h>
-#include "libohos_render/manager/KRArkTSManager.h"
-#include "libohos_render/scheduler/KRContextScheduler.h"
-#include "libohos_render/utils/KRConvertUtil.h"
-
 KRRenderAdapterManager &KRRenderAdapterManager::GetInstance() {
     static KRRenderAdapterManager adapter_manager;
     return adapter_manager;
-}
-
-void KRRenderAdapterManager::OnFatalException(const KRAnyValue &instance_id, const std::string &stack) {
-    CallArkTsExceptionModule(instance_id, "onException", stack);
-}
-
-void KRRenderAdapterManager::CallArkTsExceptionModule(const KRAnyValue &instance_id, const std::string &method_name,
-                                                      const std::string &stack) {
-    KRContextScheduler::ScheduleTaskOnMainThread(false, [instance_id, method_name, stack] {
-        auto module_name = KRRenderValue::Make(u"KRExceptionModule");
-        KRRenderValueMap params;
-        params[u"stack"] = KRRenderValue::Make(kuikly::util::UTF8ToUTF16(stack));
-        KRArkTSManager::GetInstance().CallArkTSMethod(instance_id, KRNativeCallArkTSMethod::CallModuleMethod,
-                                                      module_name, KRRenderValue::Make(kuikly::util::AsciiToUTF16(method_name)),
-                                                      NewKRRenderValue(params), nullptr, nullptr, nullptr);
-    });
 }
 
 void KRRenderAdapterManager::Log(const LogLevel &log_level, const std::string &tag, const std::string &msg) {
@@ -94,3 +73,24 @@ std::shared_ptr<IKRColorParseAdapter> KRRenderAdapterManager::GetColorAdapter() 
 IKRImageAdapter *KRRenderAdapterManager::GetImageAdapter() {
     return image_adapter_;
 }
+
+// ---- kr-modules log backend (crates/kr-modules/src/ffi.rs) ----
+// `KRLogModule` logs through the registered business log adapter; hidden
+// visibility like the other C++ services the Rust renderer calls.
+#if defined(__GNUC__)
+#define KRCPP_MODULE_INTERNAL __attribute__((visibility("hidden")))
+#else
+#define KRCPP_MODULE_INTERNAL
+#endif
+
+extern "C" {
+
+KRCPP_MODULE_INTERNAL bool KRCppModule_HasCustomLogAdapter() {
+    return KRRenderAdapterManager::GetInstance().HasCustomLogAdapter();
+}
+
+KRCPP_MODULE_INTERNAL void KRCppModule_Log(int32_t level, const char *tag, const char *msg) {
+    KRRenderAdapterManager::GetInstance().Log(static_cast<LogLevel>(level), tag ? tag : "", msg ? msg : "");
+}
+
+}  // extern "C"

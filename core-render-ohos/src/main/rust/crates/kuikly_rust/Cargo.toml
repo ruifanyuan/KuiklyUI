@@ -1,0 +1,17 @@
+[package]
+name = "kuikly_rust"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+crate-type = ["staticlib"]
+path = "src/lib.rs"
+
+[dependencies]
+kr-ffi.workspace = true
+kr-json.workspace = true
+kr-thread.workspace = true
+kr-core.workspace = true
+kr-views.workspace = true
+kr-modules.workspace = true
+kr-perf.workspace = true

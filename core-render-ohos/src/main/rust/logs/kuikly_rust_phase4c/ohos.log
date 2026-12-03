@@ -1,0 +1,889 @@
+12-02 22:56:12.686  1519  1519 I A00000/testTag: AbilityStage onCreate
+12-02 22:56:12.687  1519  1519 I A00001/knoi: initTraceFunc beginTrace != null true  endTrace != null true
+12-02 22:56:12.687  1519  1519 D A00001/knoi: register thread safe function success. tid = 1519
+12-02 22:56:12.687  1519  1519 I A00001/knoi: registerDeclareForwarder successful.
+12-02 22:56:12.687  1519  1519 I A00001/knoi: registerForwarder successful.
+12-02 22:56:12.688  1519  1519 I A00001/knoi: registerBindFunction successful.
+12-02 22:56:12.688  1519  1519 I A00001/knoi: registerServiceExport successful.
+12-02 22:56:12.689  1519  1519 D A00001/knoi: register Service ServiceProvider(name=KuiklyDemoBuglyService, api=null, singleton=true, factory=com.tencent.tmm.knoi.modules.demo.registerKuiklyDemoBuglyServiceProvider$1@557b1c38).name success .
+12-02 22:56:12.694  1519  1519 I A00000/Bugly: --------------------------------------------------------------------------------------------
+12-02 22:56:12.695  1519  1519 I A00000/Bugly: [init] Bugly PRO 0.5.1 初始化 -- Bugly PRO 0.5.1 is starting init.
+12-02 22:56:12.695  1519  1519 I A00000/Bugly: [init] Bugly 上报域名: https://pro.bugly.qq.com -- Bugly upload domain: https://pro.bugly.qq.com
+12-02 22:56:12.695  1519  1519 I A00000/Bugly: [init] 使用前请确认Bugly版本 -- Please check Bugly version before start.
+12-02 22:56:12.695  1519  1519 I A00000/Bugly: [init] Bugly debug模式: true -- Bugly debug mode: true.
+12-02 22:56:12.695  1519  1519 I A00000/Bugly: --------------------------------------------------------------------------------------------
+12-02 22:56:12.753  1519  1519 I A00000/Bugly: register ability lifecycle success, id: 0
+12-02 22:56:12.755  1519  1519 D A00001/knoi: callService KuiklyDemoBuglyService#registerUnhandledExceptionHook : params = [com.tencent.tmm.knoi.converter.JSCallbackTypeConverter$convertJSValueToKotlinValue$funcWrapper$1@850f87f0]
+12-02 22:56:12.755  1519  1519 D A00001/knoi: callService KuiklyDemoBuglyService#registerUnhandledExceptionHook : result = kotlin.Unit
+12-02 22:56:12.823  1519  1519 I A00000/Bugly: [db] Get bugly rdb store success.
+12-02 22:56:12.824  1519  1519 I A00000/Bugly: [db] Check and report db data in a delay task.
+12-02 22:56:12.838  1519  1519 I A00000/Bugly: get arch info: arm64-v8a
+12-02 22:56:12.854  1519  1519 I A00000/Bugly: [Native] Register main thread error handler success!
+12-02 22:56:12.859  1519  1519 I A00000/Bugly: crash event received! domain: OS
+12-02 22:56:12.859  1519  1519 I A00000/Bugly: event group Name: APP_CRASH
+12-02 22:56:12.860  1519  1519 I A00000/Bugly: user data file can not access.
+12-02 22:56:12.860  1519  1519 I A00000/Bugly: case lable is empty.
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: #+++++++++++Record By Bugly+++++++++++#
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: # APP NAME: com.tencent.kuiklyohosdemo
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: # APP VERSION: 1.0.0
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: # SDK VERSION: 0.5.1
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: # LAUNCH TIME: Wed Dec 02 2026 22:55:36 GMT+0800
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: # CRASH TYPE: NativeCrash
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: # CRASH NAME: SIGABRT(6,-6)
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: # CRASH TIME: Wed Dec 02 2026 22:55:53 GMT+0800
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: # PROCESS ID: 32528
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: # PROCESS NAME: 
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: # THREAD NAME: .kuiklyohosdemo
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: # RECORD ID: 5caa0f4c-cfab-4a65-a63f-c3543aecdc3f
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: # CRASH DEVICE: huawei
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: # CRASH STACK: 
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: #00 pc 00000000001b0958 /system/lib/ld-musl-aarch64.so.1 (raise+216) [::d5f6d7dc8423ef69e35b3451d02f9fa5]
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: #01 pc 000000000015c8d8 /system/lib/ld-musl-aarch64.so.1 (abort+24) [::d5f6d7dc8423ef69e35b3451d02f9fa5]
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: #02 pc 000000000058af2c /data/storage/el1/bundle/libs/arm64/libkuikly.so (std::sys::pal::unix::abort_internal+8) [::cced1ed737f5fee558d46459b1d8bbdc]
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: #03 pc 000000000056a7cc /data/storage/el1/bundle/libs/arm64/libkuikly.so (std::process::abort+8) [::cced1ed737f5fee558d46459b1d8bbdc]
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: #04 pc 000000000056a84c /data/storage/el1/bundle/libs/arm64/libkuikly.so (__rustc::rust_panic+68) [::cced1ed737f5fee558d46459b1d8bbdc]
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: #05 pc 000000000056a288 /data/storage/el1/bundle/libs/arm64/libkuikly.so (std::panicking::panic_with_hook+644) [::cced1ed737f5fee558d46459b1d8bbdc]
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: #06 pc 000000000058be64 /data/storage/el1/bundle/libs/arm64/libkuikly.so (std::panicking::panic_handler::{closure#0}+108) [::cced1ed737f5fee558d46459b1d8bbdc]
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: #07 pc 000000000058bdf4 /data/storage/el1/bundle/libs/arm64/libkuikly.so (std::sys::backtrace::__rust_end_short_backtrace::<std::panicking::panic_handler::{closure#0}, !>+8) [::cced1ed737f5fee558d46459b1d8bbdc]
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: #08 pc 000000000058c358 /data/storage/el1/bundle/libs/arm64/libkuikly.so (__rustc::rust_begin_unwind+28) [::cced1ed737f5fee558d46459b1d8bbdc]
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: #09 pc 00000000004b2784 /data/storage/el1/bundle/libs/arm64/libkuikly.so (core::panicking::panic_fmt+36) [::cced1ed737f5fee558d46459b1d8bbdc]
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: #10 pc 0000000000519abc /data/storage/el1/bundle/libs/arm64/libkuikly.so (kr_views::view::ViewBase::register_event::h28b54aa40f82640c+624) [::cced1ed737f5fee558d46459b1d8bbdc]
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: #11 pc 0000000000555cb0 /data/storage/el1/bundle/libs/arm64/libkuikly.so (_$LT$kr_views..scroller..KRScrollerView$u20$as$u20$kr_views..view_hooks..ViewHooks$GT$::did_init::hb312cc45964e34e6+308) [::cced1ed737f5fee558d46459b1d8bbdc]
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: #12 pc 0000000000517860 /data/storage/el1/bundle/libs/arm64/libkuikly.so (kr_views::view::ViewBase::to_init::h12972f5b33e622bd+1260) [::cced1ed737f5fee558d46459b1d8bbdc]
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: #13 pc 00000000004c8b00 /data/storage/el1/bundle/libs/arm64/libkuikly.so (_$LT$kr_core..layer..LayerHandler$u20$as$u20$kr_core..layer..Layer$GT$::create_render_view::h40dfa52bed4f8a2d+1636) [::cced1ed737f5fee558d46459b1d8bbdc]
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: #14 pc 00000000004d4b44 /data/storage/el1/bundle/libs/arm64/libkuikly.so (kr_core::core::RenderCore::perform_native_callback::hd034d3847f5ca21e+140) [::cced1ed737f5fee558d46459b1d8bbdc]
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: #15 pc 00000000004d5b34 /data/storage/el1/bundle/libs/arm64/libkuikly.so (core::ops::function::FnOnce::call_once$u7b$$u7b$vtable.shim$u7d$$u7d$::hb5732e197e6109b1+148) [::cced1ed737f5fee558d46459b1d8bbdc]
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: #16 pc 00000000004d40e4 /data/storage/el1/bundle/libs/arm64/libkuikly.so (core::ops::function::FnOnce::call_once$u7b$$u7b$vtable.shim$u7d$$u7d$::h3f85b76aeef014ea+352) [::cced1ed737f5fee558d46459b1d8bbdc]
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: #17 pc 00000000004d1434 /data/storage/el1/bundle/libs/arm64/libkuikly.so (kr_core::scheduler::ui_scheduler::UiScheduler::perform_main_thread_task_wait_to_sync_block_if_need::h82f73cd9f40c5543+120) [::cced1ed737f5fee558d46459b1d8bbdc]
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: #18 pc 00000000004a8540 /data/storage/el1/bundle/libs/arm64/libkuikly.so (KRBridge_Core_DidInit+176) [::cced1ed737f5fee558d46459b1d8bbdc]
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: #19 pc 00000000002f29b4 /data/storage/el1/bundle/libs/arm64/libkuikly.so (KRRenderView::InitRender(float, float)+316) [::cced1ed737f5fee558d46459b1d8bbdc]
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: #20 pc 00000000002f2548 /data/storage/el1/bundle/libs/arm64/libkuikly.so (KRRenderView::Init(std::__n1::shared_ptr<KRRenderContextParams>, ArkUI_Context*&, NativeResourceManager*, float, float, long)+288) [::cced1ed737f5fee558d46459b1d8bbdc]
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: #21 pc 000000000028a80c /data/storage/el1/bundle/libs/arm64/libkuikly.so (OnInitRenderView(napi_env__*, napi_callback_info__*)+1124) [::cced1ed737f5fee558d46459b1d8bbdc]
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: #22 pc 0000000000046e4c /system/lib64/platformsdk/libace_napi.z.so (panda::JSValueRef ArkNativeFunctionCallBack<true>(panda::JsiRuntimeCallInfo*)+224) [::ec74a5776773f45682027ca57b63b854]
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: #23 pc 0000000000e13c88 /system/lib64/module/arkcompiler/stub.an (RTStub_PushCallRangeAndDispatchNative+140) [::]
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: #24 pc 0000000000458c
+12-02 22:56:12.860  1519  1519 E A00000/Bugly: #+++++++++++++++++++++++++++++++++++++#
+12-02 22:56:12.860  1519  1519 I A00000/Bugly: start to do crash event callback.
+12-02 22:56:12.860  1519  1519 I A00000/Bugly: ~ finish crash event callback.
+12-02 22:56:12.860  1519  1519 I A00000/Bugly: start to assemble crash report data.
+12-02 22:56:12.863  1519  1519 I A00000/Bugly: bugly do upload, type: 0, event: NativeCrash
+12-02 22:56:12.866  1519  1519 I A00000/testTag: Ability onCreate
+12-02 22:56:12.874  1519  1643 I A03d00/JSAPP: [Upload] Do http request in sub thread, upload event: NativeCrash
+12-02 22:56:12.955  1519  1519 I A00000/testTag: Ability onWindowStageCreate
+12-02 22:56:13.005  1519  1519 I A00000/testTag: Ability onForeground
+12-02 22:56:13.050  1519  1519 I A00000/testTag: Succeeded in loading the content.
+12-02 22:56:13.051  1519  1519 I A00000/Bugly: [Upload] upload url: https://pro.bugly.qq.com/v1/xxxxxxx/upload-file?timestamp=1796223372863&nonce=5caa0f4c-cfab-4a65-a63f-c3543aecdc3f
+12-02 22:56:13.051  1519  1519 I A00000/Bugly: [Upload] response result: {"client_identify":"5caa0f4c-cfab-4a65-a63f-c3543aecdc3f","trace_id":"61f0df7e2b68616659346dc7fca97498","code":100002,"msg":"product_id: xxxxxxx invalid","next_time_in_sec":0,"config_latest_update_time":0,"limit_code":0,"limit_expiration_time":0}
+12-02 22:56:13.051  1519  1519 I A00000/Bugly: [Upload] upload failed, upload event: NativeCrash, record id: 5caa0f4c-cfab-4a65-a63f-c3543aecdc3f.
+12-02 22:56:13.076  1519  1519 I A00000/Bugly: [db] Insert crash_table table success, rowId = 12
+12-02 22:56:13.076  1519  1519 I A00000/Bugly: [sla] sla data save and report disabled by config.
+12-02 22:56:13.112  1519  1519 I A01234/KRCommonEvent: subscribe success, event=usual.event.CLICK_STATUSBAR
+12-02 22:56:13.112  1519  1519 I A00007/KRRender: KRContextScheduler created threadingMode=multi
+12-02 22:56:13.112  1519  1709 E A00007/KRRender: KRThread[kuikly] OH_QoS_SetThreadQoS failed, err=-1
+12-02 22:56:13.112  1519  1519 I A03d00/JSAPP: --KuiklyRenderView onInit--
+12-02 22:56:13.112  1519  1519 I A03d00/JSAPP: --KuiklyRenderView onInitCoreStart--
+12-02 22:56:13.113  1519  1519 I A03d00/JSAPP: --KuiklyRenderView onInitContextStart--
+12-02 22:56:13.113  1519  1519 I A03d00/JSAPP: --KuiklyRenderView onInitContextFinish--
+12-02 22:56:13.113  1519  1519 I A03d00/JSAPP: --KuiklyRenderView onCreateInstanceStart--
+12-02 22:56:13.176  1519  1519 I A03d00/JSAPP: --KuiklyRenderView onCreateInstanceFinish--
+12-02 22:56:13.181  1519  1519 I A03d00/JSAPP: --KuiklyRenderView onFirstFramePaint--
+12-02 22:56:13.181  1519  1519 I A03d00/JSAPP: --KuiklyRenderView onInitCoreFinish--
+12-02 22:56:13.181  1519  1519 I A01234/KRRender: cost time first screen: 68
+12-02 22:56:13.192  1519  1519 I A01234/LaunchMonitor: OnPageCreateFinish
+12-02 22:56:13.192  1519  1709 I A01234/router: [KLog][router]:LaunchData(
+12-02 22:56:13.192  1519  1709 I A01234/router:    firstPaintCost=94 
+12-02 22:56:13.192  1519  1709 I A01234/router:    initViewCost=25, 
+12-02 22:56:13.192  1519  1709 I A01234/router:    preloadClassCost=0, 
+12-02 22:56:13.192  1519  1709 I A01234/router:    fetchContextCodeCost=0, 
+12-02 22:56:13.192  1519  1709 I A01234/router:    initRenderCoreCost=69, 
+12-02 22:56:13.192  1519  1709 I A01234/router:    initRenderContextCost=0, 
+12-02 22:56:13.192  1519  1709 I A01234/router:    createInstanceCost=63, 
+12-02 22:56:13.192  1519  1709 I A01234/router:    newPageCost=0, 
+12-02 22:56:13.192  1519  1709 I A01234/router:    onCreatePageCost=0, 
+12-02 22:56:13.192  1519  1709 I A01234/router:    pageBuildCost=0, 
+12-02 22:56:13.192  1519  1709 I A01234/router:    pageLayoutCost=0, 
+12-02 22:56:13.192  1519  1709 I A01234/router:    renderCost=927043453, 
+12-02 22:56:13.192  1519  1709 I A01234/router: )
+12-02 22:56:13.202  1519  1519 I A03d00/JSAPP: copy file succeed:46944
+12-02 22:56:13.242  1519  1519 I A00000/Bugly: [sla] check and report sla data in delay task.
+12-02 22:56:13.242  1519  1519 I A00000/Bugly: [init] init Bugly success.
+12-02 22:56:13.243  1519  1519 I A00000/Bugly: getRunningProcessInformation success
+12-02 22:56:13.243  1519  1519 I A00000/Bugly: [config] load config now.
+12-02 22:56:13.244  1519  1519 I A00000/Bugly: [config] enable request config for first fetch.
+12-02 22:56:13.244  1519  1519 I A00000/Bugly: [config] try to load config from server.
+12-02 22:56:13.245  1519  1519 I A00000/Bugly: [sla] Successfully delete expired sla data, delete row = 0
+12-02 22:56:13.245  1519  1519 I A00000/Bugly: [sla] No sla data need to report.
+12-02 22:56:13.257  1519  1519 I A00000/Bugly: network type change: Mobile.
+12-02 22:56:13.277  1519  1519 E A00000/Bugly: [config] failed to request config from server, request result is empty.
+12-02 22:56:13.277  1519  1519 W A00000/Bugly: [config] failed to fetch data from local or server, maybe network disabled.
+12-02 22:56:13.277  1519  1519 I A00000/Bugly-PerfFileManager: Success to delete perf expired zip files.
+12-02 22:56:13.277  1519  1519 I A00000/Bugly-ModuleProxy: [init] start monitors! module name: ["looper_stack","looper_metric","memory_quantile"].
+12-02 22:56:13.277  1519  1519 I A00000/Bugly-ModuleProxy: [init] try to start module looper_stack.
+12-02 22:56:13.277  1519  1519 I A00000/Bugly-looper_stack: Jank monitor disabled, please check config.
+12-02 22:56:13.278  1519  1519 I A00000/Bugly-ModuleProxy: [init] try to start module looper_metric.
+12-02 22:56:13.278  1519  1519 I A00000/Bugly-looper_metric: Jank metric disabled, please check config.
+12-02 22:56:13.278  1519  1519 I A00000/Bugly-ModuleProxy: [init] try to start module memory_quantile.
+12-02 22:56:13.283  1519  1519 I A00000/Bugly-memory_quantile: Memory metric collector start!
+12-02 22:56:13.283  1519  1519 I A00000/Bugly-memory_quantile: Memory metric upload disabled, please check config.
+12-02 22:56:13.283  1519  1519 I A00000/Bugly: do upload dau data on start.
+12-02 22:56:13.283  1519  1519 I A00000/Bugly: start to assemble connect report data.
+12-02 22:56:13.284  1519  1519 I A00000/Bugly: bugly do upload, type: 1, event: connect
+12-02 22:56:13.285  1519  1643 I A03d00/JSAPP: [Upload] Do http request in sub thread, upload event: connect
+12-02 22:56:13.316  1519  1519 I A00000/Bugly: [Upload] upload url: https://pro.bugly.qq.com/v1/xxxxxxx/upload-json?timestamp=1796223373284&nonce=ec84d546-4b7a-413c-8067-87aed2ff4b4b
+12-02 22:56:13.316  1519  1519 I A00000/Bugly: [Upload] response result: {"client_identify":"ec84d546-4b7a-413c-8067-87aed2ff4b4b","trace_id":"362321006f8404b67f79ee5215109d5e","code":100002,"msg":"product_id: xxxxxxx invalid","next_time_in_sec":300,"config_latest_update_time":0,"limit_code":0,"limit_expiration_time":0}
+12-02 22:56:13.316  1519  1519 I A00000/Bugly: [Upload] upload failed, upload event: connect, record id: ec84d546-4b7a-413c-8067-87aed2ff4b4b.
+12-02 22:56:13.325  1519  1519 I A00000/Bugly: [db] Insert connect_table table success, rowId = 29
+12-02 22:56:22.835  1519  1519 I A00000/Bugly: [sla] sla data save and report disabled by config.
+12-02 22:56:22.842  1519  1519 I A00000/Bugly: [db] Successfully delete uploaded and over time data in crash_table, delete row=1.
+12-02 22:56:22.843  1519  1519 I A00000/Bugly: [db] Successfully delete uploaded and over time data in connect_table, delete row=1.
+12-02 22:56:22.857  1519  1519 I A00000/Bugly: [db] try to upload crash_table data: 5
+12-02 22:56:22.857  1519  1519 I A00000/Bugly: bugly do upload, type: 0, event: NativeCrash
+12-02 22:56:22.857  1519  1519 I A00000/Bugly: bugly do upload, type: 0, event: NativeCrash
+12-02 22:56:22.857  1519  1519 I A00000/Bugly: bugly do upload, type: 0, event: NativeCrash
+12-02 22:56:22.857  1519  1519 I A00000/Bugly: bugly do upload, type: 0, event: NativeCrash
+12-02 22:56:22.857  1519  1519 I A00000/Bugly: bugly do upload, type: 0, event: NativeCrash
+12-02 22:56:22.857  1519  1643 I A03d00/JSAPP: [Upload] Do http request in sub thread, upload event: NativeCrash
+12-02 22:56:22.857  1519  1519 I A00000/Bugly: [db] try to upload connect_table data: 5
+12-02 22:56:22.857  1519  1519 I A00000/Bugly: bugly do upload, type: 1, event: connect
+12-02 22:56:22.858  1519  1519 I A00000/Bugly: bugly do upload, type: 1, event: connect
+12-02 22:56:22.858  1519  1519 I A00000/Bugly: bugly do upload, type: 1, event: connect
+12-02 22:56:22.858  1519  1519 I A00000/Bugly: bugly do upload, type: 1, event: connect
+12-02 22:56:22.858  1519  1519 I A00000/Bugly: bugly do upload, type: 1, event: connect
+12-02 22:56:22.858  1519  1643 I A03d00/JSAPP: [Upload] Do http request in sub thread, upload event: NativeCrash
+12-02 22:56:22.859  1519  1643 I A03d00/JSAPP: [Upload] Do http request in sub thread, upload event: NativeCrash
+12-02 22:56:22.860  1519  1643 I A03d00/JSAPP: [Upload] Do http request in sub thread, upload event: NativeCrash
+12-02 22:56:22.860  1519  1643 I A03d00/JSAPP: [Upload] Do http request in sub thread, upload event: NativeCrash
+12-02 22:56:22.861  1519  1643 I A03d00/JSAPP: [Upload] Do http request in sub thread, upload event: connect
+12-02 22:56:22.891  1519  2052 I A03d00/JSAPP: [Upload] Do http request in sub thread, upload event: connect
+12-02 22:56:22.891  1519  2052 I A03d00/JSAPP: [Upload] Do http request in sub thread, upload event: connect
+12-02 22:56:22.892  1519  2052 I A03d00/JSAPP: [Upload] Do http request in sub thread, upload event: connect
+12-02 22:56:22.892  1519  2052 I A03d00/JSAPP: [Upload] Do http request in sub thread, upload event: connect
+12-02 22:56:23.583  1519  1519 I A00000/Bugly: [Upload] upload url: https://pro.bugly.qq.com/v1/xxxxxxx/upload-file?timestamp=1796223382857&nonce=5c9fcb65-8921-4be4-aa5f-898b0e696227
+12-02 22:56:23.583  1519  1519 I A00000/Bugly: [Upload] response result: {"client_identify":"5c9fcb65-8921-4be4-aa5f-898b0e696227","trace_id":"5ea21e689e410cffc235426097eafc7c","code":100002,"msg":"product_id: xxxxxxx invalid","next_time_in_sec":0,"config_latest_update_time":0,"limit_code":0,"limit_expiration_time":0}
+12-02 22:56:23.583  1519  1519 I A00000/Bugly: [Upload] upload failed, upload event: NativeCrash, record id: 5c9fcb65-8921-4be4-aa5f-898b0e696227.
+12-02 22:56:23.583  1519  1519 I A00000/Bugly: [db] Update crash_table status success. recordId: 5c9fcb65-8921-4be4-aa5f-898b0e696227, status: 2
+12-02 22:56:23.583  1519  1519 I A00000/Bugly: [sla] sla data save and report disabled by config.
+12-02 22:56:23.599  1519  1519 I A00000/Bugly: [Upload] upload url: https://pro.bugly.qq.com/v1/xxxxxxx/upload-json?timestamp=1796223382858&nonce=dd193bdd-47d5-41ec-bf7e-d1cc0419b59a
+12-02 22:56:23.599  1519  1519 I A00000/Bugly: [Upload] response result: {"client_identify":"dd193bdd-47d5-41ec-bf7e-d1cc0419b59a","trace_id":"321bca38a3c7079ac924509ee57c1b97","code":100002,"msg":"product_id: xxxxxxx invalid","next_time_in_sec":300,"config_latest_update_time":0,"limit_code":0,"limit_expiration_time":0}
+12-02 22:56:23.599  1519  1519 I A00000/Bugly: [Upload] upload failed, upload event: connect, record id: dd193bdd-47d5-41ec-bf7e-d1cc0419b59a.
+12-02 22:56:23.599  1519  1519 I A00000/Bugly: [db] Update connect_table status success. recordId: dd193bdd-47d5-41ec-bf7e-d1cc0419b59a, status: 2
+12-02 22:56:23.617  1519  1519 I A00000/Bugly: [Upload] upload url: https://pro.bugly.qq.com/v1/xxxxxxx/upload-json?timestamp=1796223382857&nonce=d0892423-ac57-4254-910a-dc63312cd2f4
+12-02 22:56:23.617  1519  1519 I A00000/Bugly: [Upload] response result: {"client_identify":"d0892423-ac57-4254-910a-dc63312cd2f4","trace_id":"3f7a241ece977cd3f094d2c8e8083730","code":100002,"msg":"product_id: xxxxxxx invalid","next_time_in_sec":300,"config_latest_update_time":0,"limit_code":0,"limit_expiration_time":0}
+12-02 22:56:23.617  1519  1519 I A00000/Bugly: [Upload] upload failed, upload event: connect, record id: d0892423-ac57-4254-910a-dc63312cd2f4.
+12-02 22:56:23.618  1519  1519 I A00000/Bugly: [db] Update connect_table status success. recordId: d0892423-ac57-4254-910a-dc63312cd2f4, status: 2
+12-02 22:56:23.619  1519  1519 I A00000/Bugly: [Upload] upload url: https://pro.bugly.qq.com/v1/xxxxxxx/upload-json?timestamp=1796223382858&nonce=c5b949cf-e1f2-4472-8cf5-8e055dc2d671
+12-02 22:56:23.619  1519  1519 I A00000/Bugly: [Upload] response result: {"client_identify":"c5b949cf-e1f2-4472-8cf5-8e055dc2d671","trace_id":"721c076e2446b8b4037f44dd32363292","code":100002,"msg":"product_id: xxxxxxx invalid","next_time_in_sec":300,"config_latest_update_time":0,"limit_code":0,"limit_expiration_time":0}
+12-02 22:56:23.619  1519  1519 I A00000/Bugly: [Upload] upload failed, upload event: connect, record id: c5b949cf-e1f2-4472-8cf5-8e055dc2d671.
+12-02 22:56:23.619  1519  1519 I A00000/Bugly: [db] Update connect_table status success. recordId: c5b949cf-e1f2-4472-8cf5-8e055dc2d671, status: 2
+12-02 22:56:23.631  1519  1519 I A00000/Bugly: [Upload] upload url: https://pro.bugly.qq.com/v1/xxxxxxx/upload-json?timestamp=1796223382858&nonce=ec84d546-4b7a-413c-8067-87aed2ff4b4b
+12-02 22:56:23.631  1519  1519 I A00000/Bugly: [Upload] response result: {"client_identify":"ec84d546-4b7a-413c-8067-87aed2ff4b4b","trace_id":"35283cca781d7daaf900a3410908a010","code":100002,"msg":"product_id: xxxxxxx invalid","next_time_in_sec":300,"config_latest_update_time":0,"limit_code":0,"limit_expiration_time":0}
+12-02 22:56:23.631  1519  1519 I A00000/Bugly: [Upload] upload failed, upload event: connect, record id: ec84d546-4b7a-413c-8067-87aed2ff4b4b.
+12-02 22:56:23.631  1519  1519 I A00000/Bugly: [db] Update connect_table status success. recordId: ec84d546-4b7a-413c-8067-87aed2ff4b4b, status: 2
+12-02 22:56:23.636  1519  1519 I A00000/Bugly: [Upload] upload url: https://pro.bugly.qq.com/v1/xxxxxxx/upload-json?timestamp=1796223382858&nonce=27f85381-d670-4d53-aa1e-aab945f4114a
+12-02 22:56:23.636  1519  1519 I A00000/Bugly: [Upload] response result: {"client_identify":"27f85381-d670-4d53-aa1e-aab945f4114a","trace_id":"2417aa638cf7eb9301cf885f2be6245f","code":100002,"msg":"product_id: xxxxxxx invalid","next_time_in_sec":300,"config_latest_update_time":0,"limit_code":0,"limit_expiration_time":0}
+12-02 22:56:23.636  1519  1519 I A00000/Bugly: [Upload] upload failed, upload event: connect, record id: 27f85381-d670-4d53-aa1e-aab945f4114a.
+12-02 22:56:23.636  1519  1519 I A00000/Bugly: [db] Update connect_table status success. recordId: 27f85381-d670-4d53-aa1e-aab945f4114a, status: 2
+12-02 22:56:23.667  1519  1519 I A00000/Bugly: [Upload] upload url: https://pro.bugly.qq.com/v1/xxxxxxx/upload-file?timestamp=1796223382857&nonce=9825802b-886c-43d9-bf11-897420c8f96f
+12-02 22:56:23.667  1519  1519 I A00000/Bugly: [Upload] response result: {"client_identify":"9825802b-886c-43d9-bf11-897420c8f96f","trace_id":"ab229ffe63cdbba79f3c4f8ab1b36a45","code":100002,"msg":"product_id: xxxxxxx invalid","next_time_in_sec":0,"config_latest_update_time":0,"limit_code":0,"limit_expiration_time":0}
+12-02 22:56:23.667  1519  1519 I A00000/Bugly: [Upload] upload failed, upload event: NativeCrash, record id: 9825802b-886c-43d9-bf11-897420c8f96f.
+12-02 22:56:23.667  1519  1519 I A00000/Bugly: [db] Update crash_table status success. recordId: 9825802b-886c-43d9-bf11-897420c8f96f, status: 2
+12-02 22:56:23.667  1519  1519 I A00000/Bugly: [sla] sla data save and report disabled by config.
+12-02 22:56:23.684  1519  1519 I A00000/Bugly: [Upload] upload url: https://pro.bugly.qq.com/v1/xxxxxxx/upload-file?timestamp=1796223382857&nonce=cc2480bc-bae5-4ef8-95df-9e0f2646bdd3
+12-02 22:56:23.684  1519  1519 I A00000/Bugly: [Upload] response result: {"client_identify":"cc2480bc-bae5-4ef8-95df-9e0f2646bdd3","trace_id":"09f13c726e6659209372b6d0c8e93f26","code":100002,"msg":"product_id: xxxxxxx invalid","next_time_in_sec":0,"config_latest_update_time":0,"limit_code":0,"limit_expiration_time":0}
+12-02 22:56:23.684  1519  1519 I A00000/Bugly: [Upload] upload failed, upload event: NativeCrash, record id: cc2480bc-bae5-4ef8-95df-9e0f2646bdd3.
+12-02 22:56:23.684  1519  1519 I A00000/Bugly: [db] Update crash_table status success. recordId: cc2480bc-bae5-4ef8-95df-9e0f2646bdd3, status: 2
+12-02 22:56:23.684  1519  1519 I A00000/Bugly: [sla] sla data save and report disabled by config.
+12-02 22:56:23.686  1519  1519 I A00000/Bugly: [Upload] upload url: https://pro.bugly.qq.com/v1/xxxxxxx/upload-file?timestamp=1796223382857&nonce=5caa0f4c-cfab-4a65-a63f-c3543aecdc3f
+12-02 22:56:23.686  1519  1519 I A00000/Bugly: [Upload] response result: {"client_identify":"5caa0f4c-cfab-4a65-a63f-c3543aecdc3f","trace_id":"124f721c204ed1329bb09e66bca94c75","code":100002,"msg":"product_id: xxxxxxx invalid","next_time_in_sec":0,"config_latest_update_time":0,"limit_code":0,"limit_expiration_time":0}
+12-02 22:56:23.686  1519  1519 I A00000/Bugly: [Upload] upload failed, upload event: NativeCrash, record id: 5caa0f4c-cfab-4a65-a63f-c3543aecdc3f.
+12-02 22:56:23.687  1519  1519 I A00000/Bugly: [db] Update crash_table status success. recordId: 5caa0f4c-cfab-4a65-a63f-c3543aecdc3f, status: 2
+12-02 22:56:23.687  1519  1519 I A00000/Bugly: [sla] sla data save and report disabled by config.
+12-02 22:56:23.687  1519  1519 I A00000/Bugly: [Upload] upload url: https://pro.bugly.qq.com/v1/xxxxxxx/upload-file?timestamp=1796223382857&nonce=d2132fc9-1bcc-4cea-a643-238d5ee7f691
+12-02 22:56:23.687  1519  1519 I A00000/Bugly: [Upload] response result: {"client_identify":"d2132fc9-1bcc-4cea-a643-238d5ee7f691","trace_id":"9ad5a686fa1feb9f62c2052f3566898c","code":100002,"msg":"product_id: xxxxxxx invalid","next_time_in_sec":0,"config_latest_update_time":0,"limit_code":0,"limit_expiration_time":0}
+12-02 22:56:23.687  1519  1519 I A00000/Bugly: [Upload] upload failed, upload event: NativeCrash, record id: d2132fc9-1bcc-4cea-a643-238d5ee7f691.
+12-02 22:56:23.687  1519  1519 I A00000/Bugly: [db] Update crash_table status success. recordId: d2132fc9-1bcc-4cea-a643-238d5ee7f691, status: 2
+12-02 22:56:23.687  1519  1519 I A00000/Bugly: [sla] sla data save and report disabled by config.
+12-02 22:56:25.189  1519  1519 W C02805/ClientMsgHandler: [K:D:14356][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:25.189  1519  1519 I C02805/InputManagerImpl: [K:D:14356][OnKeyEvent:578] id:14356 recv
+12-02 22:56:25.189  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:66,InputId:14356,wid:76
+12-02 22:56:25.190  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 0) return: 1
+12-02 22:56:25.190  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] Focus system handled the key event: code:secure_field/action:0
+12-02 22:56:25.190  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14356, consumed: 1,escTrigger: 0, escDown: 0
+12-02 22:56:25.322  1519  1519 W C02805/ClientMsgHandler: [K:U:14357][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:25.322  1519  1519 I C02805/InputManagerImpl: [K:U:14357][OnKeyEvent:578] id:14357 recv
+12-02 22:56:25.322  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:67,InputId:14357,wid:76
+12-02 22:56:25.323  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 1) return: 0
+12-02 22:56:25.323  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14357, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:25.372  1519  1519 W C02805/ClientMsgHandler: [K:D:14358][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:25.372  1519  1519 I C02805/InputManagerImpl: [K:D:14358][OnKeyEvent:578] id:14358 recv
+12-02 22:56:25.372  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:68,InputId:14358,wid:76
+12-02 22:56:25.373  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 0) return: 1
+12-02 22:56:25.373  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] Focus system handled the key event: code:secure_field/action:0
+12-02 22:56:25.373  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14358, consumed: 1,escTrigger: 0, escDown: 0
+12-02 22:56:25.483  1519  1519 W C02805/ClientMsgHandler: [K:U:14359][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:25.483  1519  1519 I C02805/InputManagerImpl: [K:U:14359][OnKeyEvent:578] id:14359 recv
+12-02 22:56:25.483  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:69,InputId:14359,wid:76
+12-02 22:56:25.484  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 1) return: 0
+12-02 22:56:25.484  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14359, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:25.532  1519  1519 W C02805/ClientMsgHandler: [K:D:14360][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:25.532  1519  1519 I C02805/InputManagerImpl: [K:D:14360][OnKeyEvent:578] id:14360 recv
+12-02 22:56:25.532  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:70,InputId:14360,wid:76
+12-02 22:56:25.533  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 0) return: 1
+12-02 22:56:25.533  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] Focus system handled the key event: code:secure_field/action:0
+12-02 22:56:25.533  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14360, consumed: 1,escTrigger: 0, escDown: 0
+12-02 22:56:25.634  1519  1519 W C02805/ClientMsgHandler: [K:U:14361][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:25.634  1519  1519 I C02805/InputManagerImpl: [K:U:14361][OnKeyEvent:578] id:14361 recv
+12-02 22:56:25.634  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:71,InputId:14361,wid:76
+12-02 22:56:25.634  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 1) return: 0
+12-02 22:56:25.634  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14361, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:25.685  1519  1519 W C02805/ClientMsgHandler: [K:D:14362][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:25.685  1519  1519 I C02805/InputManagerImpl: [K:D:14362][OnKeyEvent:578] id:14362 recv
+12-02 22:56:25.685  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:72,InputId:14362,wid:76
+12-02 22:56:25.686  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 0) return: 1
+12-02 22:56:25.686  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] Focus system handled the key event: code:secure_field/action:0
+12-02 22:56:25.686  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14362, consumed: 1,escTrigger: 0, escDown: 0
+12-02 22:56:25.788  1519  1519 W C02805/ClientMsgHandler: [K:U:14363][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:25.788  1519  1519 I C02805/InputManagerImpl: [K:U:14363][OnKeyEvent:578] id:14363 recv
+12-02 22:56:25.788  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:73,InputId:14363,wid:76
+12-02 22:56:25.789  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 1) return: 0
+12-02 22:56:25.789  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14363, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:25.839  1519  1519 W C02805/ClientMsgHandler: [K:D:14364][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:25.839  1519  1519 I C02805/InputManagerImpl: [K:D:14364][OnKeyEvent:578] id:14364 recv
+12-02 22:56:25.839  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:74,InputId:14364,wid:76
+12-02 22:56:25.840  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 0) return: 1
+12-02 22:56:25.840  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] Focus system handled the key event: code:secure_field/action:0
+12-02 22:56:25.840  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14364, consumed: 1,escTrigger: 0, escDown: 0
+12-02 22:56:25.946  1519  1519 W C02805/ClientMsgHandler: [K:U:14365][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:25.946  1519  1519 I C02805/InputManagerImpl: [K:U:14365][OnKeyEvent:578] id:14365 recv
+12-02 22:56:25.946  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:75,InputId:14365,wid:76
+12-02 22:56:25.947  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 1) return: 0
+12-02 22:56:25.947  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14365, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:25.996  1519  1519 W C02805/ClientMsgHandler: [K:D:14366][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:25.996  1519  1519 I C02805/InputManagerImpl: [K:D:14366][OnKeyEvent:578] id:14366 recv
+12-02 22:56:25.996  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:76,InputId:14366,wid:76
+12-02 22:56:25.997  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 0) return: 1
+12-02 22:56:25.997  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] Focus system handled the key event: code:secure_field/action:0
+12-02 22:56:25.997  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14366, consumed: 1,escTrigger: 0, escDown: 0
+12-02 22:56:26.099  1519  1519 W C02805/ClientMsgHandler: [K:U:14367][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:26.099  1519  1519 I C02805/InputManagerImpl: [K:U:14367][OnKeyEvent:578] id:14367 recv
+12-02 22:56:26.099  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:77,InputId:14367,wid:76
+12-02 22:56:26.100  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 1) return: 0
+12-02 22:56:26.100  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14367, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:26.147  1519  1519 W C02805/ClientMsgHandler: [K:D:14368][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:26.147  1519  1519 I C02805/InputManagerImpl: [K:D:14368][OnKeyEvent:578] id:14368 recv
+12-02 22:56:26.147  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:78,InputId:14368,wid:76
+12-02 22:56:26.148  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 0) return: 1
+12-02 22:56:26.148  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] Focus system handled the key event: code:secure_field/action:0
+12-02 22:56:26.148  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14368, consumed: 1,escTrigger: 0, escDown: 0
+12-02 22:56:26.268  1519  1519 W C02805/ClientMsgHandler: [K:U:14369][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:26.268  1519  1519 I C02805/InputManagerImpl: [K:U:14369][OnKeyEvent:578] id:14369 recv
+12-02 22:56:26.268  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:79,InputId:14369,wid:76
+12-02 22:56:26.270  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 1) return: 0
+12-02 22:56:26.270  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14369, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:27.376  1519  1519 I C02805/InputKeyFlow: [][OnPointerEvent:242] ac: down: 14370
+12-02 22:56:27.376  1519  1519 I C02805/InputKeyFlow: [P:D:14370][OnPointerEvent:645] recv
+12-02 22:56:27.376  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:2,InputId:14370,wid:76,ac:2
+12-02 22:56:27.378  1519  1519 I C03951/InputKeyFlow: [(100000:100000:scope)] ITK Id:14370, fId:10000, T:0, I=0, M=0
+12-02 22:56:27.378  1519  1519 I C03951/InputKeyFlow: [(100000:100000:scope)] ITK Id:14370, TTHNI:fId: 10000
+12-02 22:56:27.378  1519  1519 W C03951/InputKeyFlow: [(100000:100000:scope)] Touch test result is empty.
+12-02 22:56:27.378  1519  1519 I C03951/InputKeyFlow: [(100000:100000:scope)] ITK Id:14370, TTHRTI: 
+12-02 22:56:27.378  1519  1519 I C03919/AceInputTracking: [(100000:100000:scope)] Consumed id:14370, last id:-1
+12-02 22:56:27.378  1519  1519 I C04213/InputKeyFlow: ConsumePointerEventInner: InputId:14370,wid:76,pointId:10000,srcType:2,rect:[0,0,1316,2832],notify:1
+12-02 22:56:27.486  1519  1519 I C02805/InputKeyFlow: [][OnPointerEvent:242] ac: up: 14371
+12-02 22:56:27.486  1519  1519 I C02805/InputKeyFlow: [P:U:14371][OnPointerEvent:645] recv
+12-02 22:56:27.486  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:3,InputId:14371,wid:76,ac:4
+12-02 22:56:27.489  1519  1519 I C03951/InputKeyFlow: [(100000:100000:scope)] ITK Id:14371, fId:10000, T:1, I=0, M=0
+12-02 22:56:27.490  1519  1519 I C03919/AceInputTracking: [(100000:100000:scope)] Consumed id:14371, last id:-1
+12-02 22:56:27.490  1519  1519 I C04213/InputKeyFlow: ConsumePointerEventInner: InputId:14371,wid:76,pointId:10000,srcType:2,rect:[0,0,1316,2832],notify:1
+12-02 22:56:28.022  1519  1519 W C02805/ClientMsgHandler: [K:D:14372][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.022  1519  1519 I C02805/InputManagerImpl: [K:D:14372][OnKeyEvent:578] id:14372 recv
+12-02 22:56:28.022  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:80,InputId:14372,wid:76
+12-02 22:56:28.027  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 0) return: 0
+12-02 22:56:28.027  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14372, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:28.028  1519  1519 W C02805/ClientMsgHandler: [K:D:14373][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.028  1519  1519 I C02805/InputManagerImpl: [K:D:14373][OnKeyEvent:578] id:14373 recv
+12-02 22:56:28.028  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:81,InputId:14373,wid:76
+12-02 22:56:28.038  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand len: 1 reason: 1
+12-02 22:56:28.040  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.041  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.041  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand MarkDirtyNode 19, reason: 1
+12-02 22:56:28.041  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 0) return: 1
+12-02 22:56:28.041  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] Focus system handled the key event: code:secure_field/action:0
+12-02 22:56:28.041  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14373, consumed: 1,escTrigger: 0, escDown: 0
+12-02 22:56:28.044  1519  1519 I C03912/AceTextInput: [(100000:100000:scope)] after move, handleRect.GetX():26.215012,handleRect.GetY():39.470001
+12-02 22:56:28.044  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] gradientMode = 0 fluidLightMode = 0
+12-02 22:56:28.044  1519  1519 I C01c10/ImsaKit: line: 853, function: OnCursorUpdate,left: 96, top: 1081, height: 61.
+12-02 22:56:28.044  1519  1519 I C01c10/ImsaKit: line: 888, function: OnSelectionChange,IMC size: 1, range: 0/0/1/1.
+12-02 22:56:28.044  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] UpdateCaretInfoToController, left 96.215012, top 1081.470001, width 7.000000, height 61.529999, selectController_ Start 1, end 1
+12-02 22:56:28.044  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] On change previewText, len:0, index:<private>
+12-02 22:56:28.045  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] addedLen=1, removedLen=0
+12-02 22:56:28.047  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.047  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.092  1519  1519 W C02805/ClientMsgHandler: [K:U:14374][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.092  1519  1519 I C02805/InputManagerImpl: [K:U:14374][OnKeyEvent:578] id:14374 recv
+12-02 22:56:28.092  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:82,InputId:14374,wid:76
+12-02 22:56:28.094  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 1) return: 0
+12-02 22:56:28.094  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14374, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:28.094  1519  1519 W C02805/ClientMsgHandler: [K:U:14375][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.094  1519  1519 I C02805/InputManagerImpl: [K:U:14375][OnKeyEvent:578] id:14375 recv
+12-02 22:56:28.094  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:83,InputId:14375,wid:76
+12-02 22:56:28.096  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 1) return: 0
+12-02 22:56:28.096  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14375, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:28.097  1519  1519 W C02805/ClientMsgHandler: [K:D:14376][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.097  1519  1519 I C02805/InputManagerImpl: [K:D:14376][OnKeyEvent:578] id:14376 recv
+12-02 22:56:28.097  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:84,InputId:14376,wid:76
+12-02 22:56:28.098  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand len: 1 reason: 1
+12-02 22:56:28.098  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.098  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.098  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand MarkDirtyNode 19, reason: 1
+12-02 22:56:28.098  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 0) return: 1
+12-02 22:56:28.098  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] Focus system handled the key event: code:secure_field/action:0
+12-02 22:56:28.098  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14376, consumed: 1,escTrigger: 0, escDown: 0
+12-02 22:56:28.118  1519  1519 I C03912/AceTextInput: [(100000:100000:scope)] after move, handleRect.GetX():38.867508,handleRect.GetY():39.470001
+12-02 22:56:28.118  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] gradientMode = 0 fluidLightMode = 0
+12-02 22:56:28.118  1519  1519 I C01c10/ImsaKit: line: 853, function: OnCursorUpdate,left: 108, top: 1081, height: 61.
+12-02 22:56:28.119  1519  1519 I C01c10/ImsaKit: line: 888, function: OnSelectionChange,IMC size: 2, range: 1/1/2/2.
+12-02 22:56:28.119  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] UpdateCaretInfoToController, left 108.867508, top 1081.470001, width 7.000000, height 61.529999, selectController_ Start 2, end 2
+12-02 22:56:28.119  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] On change previewText, len:0, index:<private>
+12-02 22:56:28.119  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] addedLen=1, removedLen=0
+12-02 22:56:28.121  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.121  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.154  1519  1519 W C02805/ClientMsgHandler: [K:U:14377][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.154  1519  1519 I C02805/InputManagerImpl: [K:U:14377][OnKeyEvent:578] id:14377 recv
+12-02 22:56:28.154  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:85,InputId:14377,wid:76
+12-02 22:56:28.155  1519  1519 W C02805/ClientMsgHandler: [K:D:14378][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.155  1519  1519 I C02805/InputManagerImpl: [K:D:14378][OnKeyEvent:578] id:14378 recv
+12-02 22:56:28.155  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:86,InputId:14378,wid:76
+12-02 22:56:28.155  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 1) return: 0
+12-02 22:56:28.156  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14377, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:28.156  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand len: 1 reason: 1
+12-02 22:56:28.156  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.156  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.156  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand MarkDirtyNode 19, reason: 1
+12-02 22:56:28.156  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 0) return: 1
+12-02 22:56:28.156  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] Focus system handled the key event: code:secure_field/action:0
+12-02 22:56:28.157  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14378, consumed: 1,escTrigger: 0, escDown: 0
+12-02 22:56:28.178  1519  1519 I C03912/AceTextInput: [(100000:100000:scope)] after move, handleRect.GetX():62.755005,handleRect.GetY():39.470001
+12-02 22:56:28.178  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] gradientMode = 0 fluidLightMode = 0
+12-02 22:56:28.178  1519  1519 I C01c10/ImsaKit: line: 853, function: OnCursorUpdate,left: 132, top: 1081, height: 61.
+12-02 22:56:28.179  1519  1519 I C01c10/ImsaKit: line: 888, function: OnSelectionChange,IMC size: 3, range: 2/2/3/3.
+12-02 22:56:28.179  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] UpdateCaretInfoToController, left 132.755005, top 1081.470001, width 7.000000, height 61.529999, selectController_ Start 3, end 3
+12-02 22:56:28.179  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] On change previewText, len:0, index:<private>
+12-02 22:56:28.179  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] addedLen=1, removedLen=0
+12-02 22:56:28.180  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.180  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.202  1519  1519 W C02805/ClientMsgHandler: [K:U:14379][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.202  1519  1519 I C02805/InputManagerImpl: [K:U:14379][OnKeyEvent:578] id:14379 recv
+12-02 22:56:28.202  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:87,InputId:14379,wid:76
+12-02 22:56:28.203  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 1) return: 0
+12-02 22:56:28.203  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14379, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:28.203  1519  1519 W C02805/ClientMsgHandler: [K:D:14380][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.203  1519  1519 I C02805/InputManagerImpl: [K:D:14380][OnKeyEvent:578] id:14380 recv
+12-02 22:56:28.203  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:88,InputId:14380,wid:76
+12-02 22:56:28.204  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand len: 1 reason: 1
+12-02 22:56:28.204  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.204  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.204  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand MarkDirtyNode 19, reason: 1
+12-02 22:56:28.204  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 0) return: 1
+12-02 22:56:28.204  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] Focus system handled the key event: code:secure_field/action:0
+12-02 22:56:28.204  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14380, consumed: 1,escTrigger: 0, escDown: 0
+12-02 22:56:28.260  1519  1519 I C03912/AceTextInput: [(100000:100000:scope)] after move, handleRect.GetX():82.075012,handleRect.GetY():39.470001
+12-02 22:56:28.260  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] gradientMode = 0 fluidLightMode = 0
+12-02 22:56:28.260  1519  1519 I C01c10/ImsaKit: line: 853, function: OnCursorUpdate,left: 152, top: 1081, height: 61.
+12-02 22:56:28.262  1519  1519 I C01c10/ImsaKit: line: 888, function: OnSelectionChange,IMC size: 4, range: 3/3/4/4.
+12-02 22:56:28.263  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] UpdateCaretInfoToController, left 152.075012, top 1081.470001, width 7.000000, height 61.529999, selectController_ Start 4, end 4
+12-02 22:56:28.263  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] On change previewText, len:0, index:<private>
+12-02 22:56:28.263  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] addedLen=1, removedLen=0
+12-02 22:56:28.264  1519  1519 W C02805/ClientMsgHandler: [K:U:14381][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.264  1519  1519 I C02805/InputManagerImpl: [K:U:14381][OnKeyEvent:578] id:14381 recv
+12-02 22:56:28.264  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:89,InputId:14381,wid:76
+12-02 22:56:28.266  1519  1519 W C02805/ClientMsgHandler: [K:D:14382][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.267  1519  1519 I C02805/InputManagerImpl: [K:D:14382][OnKeyEvent:578] id:14382 recv
+12-02 22:56:28.267  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:90,InputId:14382,wid:76
+12-02 22:56:28.268  1519  1519 W C02805/ClientMsgHandler: [K:D:14383][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.268  1519  1519 I C02805/InputManagerImpl: [K:D:14383][OnKeyEvent:578] id:14383 recv
+12-02 22:56:28.268  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:91,InputId:14383,wid:76
+12-02 22:56:28.273  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.275  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.275  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 1) return: 0
+12-02 22:56:28.276  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14381, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:28.276  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 0) return: 0
+12-02 22:56:28.276  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14382, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:28.276  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand len: 1 reason: 1
+12-02 22:56:28.278  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.279  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.279  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand MarkDirtyNode 19, reason: 1
+12-02 22:56:28.279  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 0) return: 1
+12-02 22:56:28.279  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] Focus system handled the key event: code:secure_field/action:0
+12-02 22:56:28.279  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14383, consumed: 1,escTrigger: 0, escDown: 0
+12-02 22:56:28.286  1519  1519 I C03912/AceTextInput: [(100000:100000:scope)] after move, handleRect.GetX():114.310028,handleRect.GetY():39.470001
+12-02 22:56:28.286  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] gradientMode = 0 fluidLightMode = 0
+12-02 22:56:28.286  1519  1519 I C01c10/ImsaKit: line: 853, function: OnCursorUpdate,left: 184, top: 1081, height: 61.
+12-02 22:56:28.287  1519  1519 I C01c10/ImsaKit: line: 888, function: OnSelectionChange,IMC size: 5, range: 4/4/5/5.
+12-02 22:56:28.288  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] UpdateCaretInfoToController, left 184.310028, top 1081.470001, width 7.000000, height 61.529999, selectController_ Start 5, end 5
+12-02 22:56:28.289  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] On change previewText, len:0, index:<private>
+12-02 22:56:28.289  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] addedLen=1, removedLen=0
+12-02 22:56:28.291  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.292  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.321  1519  1519 W C02805/ClientMsgHandler: [K:U:14384][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.321  1519  1519 I C02805/InputManagerImpl: [K:U:14384][OnKeyEvent:578] id:14384 recv
+12-02 22:56:28.321  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:92,InputId:14384,wid:76
+12-02 22:56:28.322  1519  1519 W C02805/ClientMsgHandler: [K:U:14385][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.322  1519  1519 I C02805/InputManagerImpl: [K:U:14385][OnKeyEvent:578] id:14385 recv
+12-02 22:56:28.322  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:93,InputId:14385,wid:76
+12-02 22:56:28.324  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 1) return: 0
+12-02 22:56:28.324  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14384, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:28.324  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 1) return: 0
+12-02 22:56:28.324  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14385, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:28.324  1519  1519 W C02805/ClientMsgHandler: [K:D:14386][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.324  1519  1519 I C02805/InputManagerImpl: [K:D:14386][OnKeyEvent:578] id:14386 recv
+12-02 22:56:28.324  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:94,InputId:14386,wid:76
+12-02 22:56:28.325  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand len: 1 reason: 1
+12-02 22:56:28.326  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.326  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.326  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand MarkDirtyNode 19, reason: 1
+12-02 22:56:28.326  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 0) return: 1
+12-02 22:56:28.326  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] Focus system handled the key event: code:secure_field/action:0
+12-02 22:56:28.326  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14386, consumed: 1,escTrigger: 0, escDown: 0
+12-02 22:56:28.360  1519  1519 I C03912/AceTextInput: [(100000:100000:scope)] after move, handleRect.GetX():126.962524,handleRect.GetY():39.470001
+12-02 22:56:28.360  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] gradientMode = 0 fluidLightMode = 0
+12-02 22:56:28.360  1519  1519 I C01c10/ImsaKit: line: 853, function: OnCursorUpdate,left: 196, top: 1081, height: 61.
+12-02 22:56:28.360  1519  1519 I C01c10/ImsaKit: line: 888, function: OnSelectionChange,IMC size: 6, range: 5/5/6/6.
+12-02 22:56:28.361  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] UpdateCaretInfoToController, left 196.962524, top 1081.470001, width 7.000000, height 61.529999, selectController_ Start 6, end 6
+12-02 22:56:28.362  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] On change previewText, len:0, index:<private>
+12-02 22:56:28.362  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] addedLen=1, removedLen=0
+12-02 22:56:28.363  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.363  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.376  1519  1519 W C02805/ClientMsgHandler: [K:U:14387][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.376  1519  1519 I C02805/InputManagerImpl: [K:U:14387][OnKeyEvent:578] id:14387 recv
+12-02 22:56:28.376  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:95,InputId:14387,wid:76
+12-02 22:56:28.377  1519  2299 I C02805/InputKeyFlow: [][MarkProcessed:67] Ffrt PE:14288 14387
+12-02 22:56:28.377  1519  1519 W C02805/ClientMsgHandler: [K:D:14388][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.377  1519  1519 I C02805/InputManagerImpl: [K:D:14388][OnKeyEvent:578] id:14388 recv
+12-02 22:56:28.377  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:96,InputId:14388,wid:76
+12-02 22:56:28.378  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 1) return: 0
+12-02 22:56:28.378  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14387, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:28.378  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand len: 1 reason: 1
+12-02 22:56:28.380  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.380  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.380  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand MarkDirtyNode 19, reason: 1
+12-02 22:56:28.380  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 0) return: 1
+12-02 22:56:28.380  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] Focus system handled the key event: code:secure_field/action:0
+12-02 22:56:28.381  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14388, consumed: 1,escTrigger: 0, escDown: 0
+12-02 22:56:28.396  1519  1519 I C03912/AceTextInput: [(100000:100000:scope)] after move, handleRect.GetX():155.680023,handleRect.GetY():39.470001
+12-02 22:56:28.396  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] gradientMode = 0 fluidLightMode = 0
+12-02 22:56:28.396  1519  1519 I C01c10/ImsaKit: line: 853, function: OnCursorUpdate,left: 225, top: 1081, height: 61.
+12-02 22:56:28.396  1519  1519 I C01c10/ImsaKit: line: 888, function: OnSelectionChange,IMC size: 7, range: 6/6/7/7.
+12-02 22:56:28.396  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] UpdateCaretInfoToController, left 225.680023, top 1081.470001, width 7.000000, height 61.529999, selectController_ Start 7, end 7
+12-02 22:56:28.397  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] On change previewText, len:0, index:<private>
+12-02 22:56:28.397  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] addedLen=1, removedLen=0
+12-02 22:56:28.398  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.398  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.438  1519  1519 W C02805/ClientMsgHandler: [K:U:14389][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.438  1519  1519 I C02805/InputManagerImpl: [K:U:14389][OnKeyEvent:578] id:14389 recv
+12-02 22:56:28.438  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:97,InputId:14389,wid:76
+12-02 22:56:28.439  1519  1519 W C02805/ClientMsgHandler: [K:D:14390][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.439  1519  1519 I C02805/InputManagerImpl: [K:D:14390][OnKeyEvent:578] id:14390 recv
+12-02 22:56:28.439  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:98,InputId:14390,wid:76
+12-02 22:56:28.440  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 1) return: 0
+12-02 22:56:28.440  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14389, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:28.440  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand len: 1 reason: 1
+12-02 22:56:28.441  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.443  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.443  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand MarkDirtyNode 19, reason: 1
+12-02 22:56:28.443  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 0) return: 1
+12-02 22:56:28.443  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] Focus system handled the key event: code:secure_field/action:0
+12-02 22:56:28.443  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14390, consumed: 1,escTrigger: 0, escDown: 0
+12-02 22:56:28.443  1519  1519 I C03912/AceTextInput: [(100000:100000:scope)] after move, handleRect.GetX():196.735031,handleRect.GetY():39.470001
+12-02 22:56:28.443  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] gradientMode = 0 fluidLightMode = 0
+12-02 22:56:28.443  1519  1519 I C01c10/ImsaKit: line: 853, function: OnCursorUpdate,left: 266, top: 1081, height: 61.
+12-02 22:56:28.444  1519  1519 I C01c10/ImsaKit: line: 888, function: OnSelectionChange,IMC size: 8, range: 7/7/8/8.
+12-02 22:56:28.444  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] UpdateCaretInfoToController, left 266.735031, top 1081.470001, width 7.000000, height 61.529999, selectController_ Start 8, end 8
+12-02 22:56:28.444  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] On change previewText, len:0, index:<private>
+12-02 22:56:28.444  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] addedLen=1, removedLen=0
+12-02 22:56:28.445  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.445  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.496  1519  1519 W C02805/ClientMsgHandler: [K:U:14391][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.496  1519  1519 I C02805/InputManagerImpl: [K:U:14391][OnKeyEvent:578] id:14391 recv
+12-02 22:56:28.496  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:99,InputId:14391,wid:76
+12-02 22:56:28.497  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 1) return: 0
+12-02 22:56:28.497  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14391, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:28.497  1519  1519 W C02805/ClientMsgHandler: [K:D:14392][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.497  1519  1519 I C02805/InputManagerImpl: [K:D:14392][OnKeyEvent:578] id:14392 recv
+12-02 22:56:28.497  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:100,InputId:14392,wid:76
+12-02 22:56:28.498  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 0) return: 0
+12-02 22:56:28.498  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14392, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:28.498  1519  1519 W C02805/ClientMsgHandler: [K:D:14393][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.498  1519  1519 I C02805/InputManagerImpl: [K:D:14393][OnKeyEvent:578] id:14393 recv
+12-02 22:56:28.498  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:101,InputId:14393,wid:76
+12-02 22:56:28.499  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand len: 1 reason: 1
+12-02 22:56:28.499  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.499  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.499  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand MarkDirtyNode 19, reason: 1
+12-02 22:56:28.499  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 0) return: 1
+12-02 22:56:28.499  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] Focus system handled the key event: code:secure_field/action:0
+12-02 22:56:28.499  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14393, consumed: 1,escTrigger: 0, escDown: 0
+12-02 22:56:28.516  1519  1519 I C03912/AceTextInput: [(100000:100000:scope)] after move, handleRect.GetX():234.220032,handleRect.GetY():39.470001
+12-02 22:56:28.516  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] gradientMode = 0 fluidLightMode = 0
+12-02 22:56:28.516  1519  1519 I C01c10/ImsaKit: line: 853, function: OnCursorUpdate,left: 304, top: 1081, height: 61.
+12-02 22:56:28.516  1519  1519 I C01c10/ImsaKit: line: 888, function: OnSelectionChange,IMC size: 9, range: 8/8/9/9.
+12-02 22:56:28.517  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] UpdateCaretInfoToController, left 304.220032, top 1081.470001, width 7.000000, height 61.529999, selectController_ Start 9, end 9
+12-02 22:56:28.517  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] On change previewText, len:0, index:<private>
+12-02 22:56:28.517  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] addedLen=1, removedLen=0
+12-02 22:56:28.517  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.517  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.551  1519  1519 W C02805/ClientMsgHandler: [K:U:14394][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.551  1519  1519 I C02805/InputManagerImpl: [K:U:14394][OnKeyEvent:578] id:14394 recv
+12-02 22:56:28.551  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:102,InputId:14394,wid:76
+12-02 22:56:28.552  1519  1519 W C02805/ClientMsgHandler: [K:U:14395][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.552  1519  1519 I C02805/InputManagerImpl: [K:U:14395][OnKeyEvent:578] id:14395 recv
+12-02 22:56:28.552  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:103,InputId:14395,wid:76
+12-02 22:56:28.552  1519  1519 W C02805/ClientMsgHandler: [K:D:14396][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.552  1519  1519 I C02805/InputManagerImpl: [K:D:14396][OnKeyEvent:578] id:14396 recv
+12-02 22:56:28.552  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:104,InputId:14396,wid:76
+12-02 22:56:28.554  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 1) return: 0
+12-02 22:56:28.554  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14394, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:28.554  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 1) return: 0
+12-02 22:56:28.554  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14395, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:28.554  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand len: 1 reason: 1
+12-02 22:56:28.555  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.556  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.556  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand MarkDirtyNode 19, reason: 1
+12-02 22:56:28.556  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 0) return: 1
+12-02 22:56:28.556  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] Focus system handled the key event: code:secure_field/action:0
+12-02 22:56:28.556  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14396, consumed: 1,escTrigger: 0, escDown: 0
+12-02 22:56:28.556  1519  1519 I C03912/AceTextInput: [(100000:100000:scope)] after move, handleRect.GetX():262.937531,handleRect.GetY():39.470001
+12-02 22:56:28.556  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] gradientMode = 0 fluidLightMode = 0
+12-02 22:56:28.556  1519  1519 I C01c10/ImsaKit: line: 853, function: OnCursorUpdate,left: 332, top: 1081, height: 61.
+12-02 22:56:28.556  1519  1519 I C01c10/ImsaKit: line: 888, function: OnSelectionChange,IMC size: 10, range: 9/9/10/10.
+12-02 22:56:28.556  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] UpdateCaretInfoToController, left 332.937531, top 1081.470001, width 7.000000, height 61.529999, selectController_ Start 10, end 10
+12-02 22:56:28.556  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] On change previewText, len:0, index:<private>
+12-02 22:56:28.556  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] addedLen=1, removedLen=0
+12-02 22:56:28.557  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.558  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.607  1519  1519 W C02805/ClientMsgHandler: [K:U:14397][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.607  1519  1519 I C02805/InputManagerImpl: [K:U:14397][OnKeyEvent:578] id:14397 recv
+12-02 22:56:28.607  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:105,InputId:14397,wid:76
+12-02 22:56:28.608  1519  1519 W C02805/ClientMsgHandler: [K:D:14398][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.608  1519  1519 I C02805/InputManagerImpl: [K:D:14398][OnKeyEvent:578] id:14398 recv
+12-02 22:56:28.608  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:106,InputId:14398,wid:76
+12-02 22:56:28.609  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 1) return: 0
+12-02 22:56:28.609  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14397, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:28.609  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand len: 1 reason: 1
+12-02 22:56:28.609  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.609  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.609  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand MarkDirtyNode 19, reason: 1
+12-02 22:56:28.609  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 0) return: 1
+12-02 22:56:28.609  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] Focus system handled the key event: code:secure_field/action:0
+12-02 22:56:28.609  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14398, consumed: 1,escTrigger: 0, escDown: 0
+12-02 22:56:28.622  1519  1519 I C03912/AceTextInput: [(100000:100000:scope)] after move, handleRect.GetX():307.772522,handleRect.GetY():39.470001
+12-02 22:56:28.622  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] gradientMode = 0 fluidLightMode = 0
+12-02 22:56:28.622  1519  1519 I C01c10/ImsaKit: line: 853, function: OnCursorUpdate,left: 377, top: 1081, height: 61.
+12-02 22:56:28.622  1519  1519 I C01c10/ImsaKit: line: 888, function: OnSelectionChange,IMC size: 11, range: 10/10/11/11.
+12-02 22:56:28.622  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] UpdateCaretInfoToController, left 377.772522, top 1081.470001, width 7.000000, height 61.529999, selectController_ Start 11, end 11
+12-02 22:56:28.623  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] On change previewText, len:0, index:<private>
+12-02 22:56:28.623  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] addedLen=1, removedLen=0
+12-02 22:56:28.623  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.623  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.666  1519  1519 W C02805/ClientMsgHandler: [K:U:14399][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.666  1519  1519 I C02805/InputManagerImpl: [K:U:14399][OnKeyEvent:578] id:14399 recv
+12-02 22:56:28.666  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:107,InputId:14399,wid:76
+12-02 22:56:28.666  1519  1519 W C02805/ClientMsgHandler: [K:D:14400][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.666  1519  1519 I C02805/InputManagerImpl: [K:D:14400][OnKeyEvent:578] id:14400 recv
+12-02 22:56:28.666  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:108,InputId:14400,wid:76
+12-02 22:56:28.666  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 1) return: 0
+12-02 22:56:28.666  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14399, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:28.666  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand len: 1 reason: 1
+12-02 22:56:28.667  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.667  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.667  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand MarkDirtyNode 19, reason: 1
+12-02 22:56:28.667  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 0) return: 1
+12-02 22:56:28.667  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] Focus system handled the key event: code:secure_field/action:0
+12-02 22:56:28.667  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14400, consumed: 1,escTrigger: 0, escDown: 0
+12-02 22:56:28.668  1519  1519 I C03912/AceTextInput: [(100000:100000:scope)] after move, handleRect.GetX():338.800049,handleRect.GetY():39.470001
+12-02 22:56:28.668  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] gradientMode = 0 fluidLightMode = 0
+12-02 22:56:28.668  1519  1519 I C01c10/ImsaKit: line: 853, function: OnCursorUpdate,left: 408, top: 1081, height: 61.
+12-02 22:56:28.669  1519  1519 I C01c10/ImsaKit: line: 888, function: OnSelectionChange,IMC size: 12, range: 11/11/12/12.
+12-02 22:56:28.670  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] UpdateCaretInfoToController, left 408.800049, top 1081.470001, width 7.000000, height 61.529999, selectController_ Start 12, end 12
+12-02 22:56:28.670  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] On change previewText, len:0, index:<private>
+12-02 22:56:28.670  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] addedLen=1, removedLen=0
+12-02 22:56:28.670  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.670  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.716  1519  1519 W C02805/ClientMsgHandler: [K:U:14401][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.716  1519  1519 I C02805/InputManagerImpl: [K:U:14401][OnKeyEvent:578] id:14401 recv
+12-02 22:56:28.716  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:109,InputId:14401,wid:76
+12-02 22:56:28.718  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 1) return: 0
+12-02 22:56:28.718  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14401, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:28.718  1519  1519 W C02805/ClientMsgHandler: [K:D:14402][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.718  1519  1519 I C02805/InputManagerImpl: [K:D:14402][OnKeyEvent:578] id:14402 recv
+12-02 22:56:28.718  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:110,InputId:14402,wid:76
+12-02 22:56:28.719  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 0) return: 0
+12-02 22:56:28.719  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14402, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:28.719  1519  1519 W C02805/ClientMsgHandler: [K:D:14403][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.719  1519  1519 I C02805/InputManagerImpl: [K:D:14403][OnKeyEvent:578] id:14403 recv
+12-02 22:56:28.719  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:111,InputId:14403,wid:76
+12-02 22:56:28.719  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand len: 1 reason: 1
+12-02 22:56:28.720  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.721  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.721  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand MarkDirtyNode 19, reason: 1
+12-02 22:56:28.721  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 0) return: 1
+12-02 22:56:28.721  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] Focus system handled the key event: code:secure_field/action:0
+12-02 22:56:28.721  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14403, consumed: 1,escTrigger: 0, escDown: 0
+12-02 22:56:28.732  1519  1519 I C03912/AceTextInput: [(100000:100000:scope)] after move, handleRect.GetX():369.985046,handleRect.GetY():39.470001
+12-02 22:56:28.732  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] gradientMode = 0 fluidLightMode = 0
+12-02 22:56:28.732  1519  1519 I C01c10/ImsaKit: line: 853, function: OnCursorUpdate,left: 439, top: 1081, height: 61.
+12-02 22:56:28.732  1519  1519 I C01c10/ImsaKit: line: 888, function: OnSelectionChange,IMC size: 13, range: 12/12/13/13.
+12-02 22:56:28.733  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] UpdateCaretInfoToController, left 439.985046, top 1081.470001, width 7.000000, height 61.529999, selectController_ Start 13, end 13
+12-02 22:56:28.733  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] On change previewText, len:0, index:<private>
+12-02 22:56:28.733  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] addedLen=1, removedLen=0
+12-02 22:56:28.734  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.738  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.770  1519  1519 W C02805/ClientMsgHandler: [K:U:14404][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.770  1519  1519 I C02805/InputManagerImpl: [K:U:14404][OnKeyEvent:578] id:14404 recv
+12-02 22:56:28.770  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:112,InputId:14404,wid:76
+12-02 22:56:28.771  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 1) return: 0
+12-02 22:56:28.771  1519  1519 W C02805/ClientMsgHandler: [K:U:14405][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.771  1519  1519 I C02805/InputManagerImpl: [K:U:14405][OnKeyEvent:578] id:14405 recv
+12-02 22:56:28.771  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:113,InputId:14405,wid:76
+12-02 22:56:28.771  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14404, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:28.772  1519  1519 W C02805/ClientMsgHandler: [K:D:14406][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.772  1519  1519 I C02805/InputManagerImpl: [K:D:14406][OnKeyEvent:578] id:14406 recv
+12-02 22:56:28.772  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:114,InputId:14406,wid:76
+12-02 22:56:28.773  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 1) return: 0
+12-02 22:56:28.773  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14405, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:28.773  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand len: 1 reason: 1
+12-02 22:56:28.773  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.773  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.773  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand MarkDirtyNode 19, reason: 1
+12-02 22:56:28.773  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 0) return: 1
+12-02 22:56:28.773  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] Focus system handled the key event: code:secure_field/action:0
+12-02 22:56:28.773  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14406, consumed: 1,escTrigger: 0, escDown: 0
+12-02 22:56:28.779  1519  1519 I C03912/AceTextInput: [(100000:100000:scope)] after move, handleRect.GetX():396.970062,handleRect.GetY():39.470001
+12-02 22:56:28.779  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] gradientMode = 0 fluidLightMode = 0
+12-02 22:56:28.779  1519  1519 I C01c10/ImsaKit: line: 853, function: OnCursorUpdate,left: 466, top: 1081, height: 61.
+12-02 22:56:28.779  1519  1519 I C01c10/ImsaKit: line: 888, function: OnSelectionChange,IMC size: 14, range: 13/13/14/14.
+12-02 22:56:28.780  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] UpdateCaretInfoToController, left 466.970062, top 1081.470001, width 7.000000, height 61.529999, selectController_ Start 14, end 14
+12-02 22:56:28.780  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] On change previewText, len:0, index:<private>
+12-02 22:56:28.780  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] addedLen=1, removedLen=0
+12-02 22:56:28.780  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.781  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.826  1519  1519 W C02805/ClientMsgHandler: [K:U:14407][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.826  1519  1519 I C02805/InputManagerImpl: [K:U:14407][OnKeyEvent:578] id:14407 recv
+12-02 22:56:28.826  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:115,InputId:14407,wid:76
+12-02 22:56:28.827  1519  1519 W C02805/ClientMsgHandler: [K:D:14408][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.827  1519  1519 I C02805/InputManagerImpl: [K:D:14408][OnKeyEvent:578] id:14408 recv
+12-02 22:56:28.827  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:116,InputId:14408,wid:76
+12-02 22:56:28.827  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 1) return: 0
+12-02 22:56:28.828  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14407, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:28.829  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand len: 1 reason: 1
+12-02 22:56:28.830  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.832  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.832  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand MarkDirtyNode 19, reason: 1
+12-02 22:56:28.832  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 0) return: 1
+12-02 22:56:28.832  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] Focus system handled the key event: code:secure_field/action:0
+12-02 22:56:28.832  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14408, consumed: 1,escTrigger: 0, escDown: 0
+12-02 22:56:28.860  1519  1519 I C03912/AceTextInput: [(100000:100000:scope)] after move, handleRect.GetX():428.837585,handleRect.GetY():39.470001
+12-02 22:56:28.860  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] gradientMode = 0 fluidLightMode = 0
+12-02 22:56:28.860  1519  1519 I C01c10/ImsaKit: line: 853, function: OnCursorUpdate,left: 498, top: 1081, height: 61.
+12-02 22:56:28.860  1519  1519 I C01c10/ImsaKit: line: 888, function: OnSelectionChange,IMC size: 15, range: 14/14/15/15.
+12-02 22:56:28.860  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] UpdateCaretInfoToController, left 498.837585, top 1081.470001, width 7.000000, height 61.529999, selectController_ Start 15, end 15
+12-02 22:56:28.861  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] On change previewText, len:0, index:<private>
+12-02 22:56:28.861  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] addedLen=1, removedLen=0
+12-02 22:56:28.862  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.863  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.877  1519  1519 W C02805/ClientMsgHandler: [K:U:14409][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.877  1519  1519 I C02805/InputManagerImpl: [K:U:14409][OnKeyEvent:578] id:14409 recv
+12-02 22:56:28.877  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:117,InputId:14409,wid:76
+12-02 22:56:28.878  1519  1519 W C02805/ClientMsgHandler: [K:D:14410][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.878  1519  1519 I C02805/InputManagerImpl: [K:D:14410][OnKeyEvent:578] id:14410 recv
+12-02 22:56:28.878  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:118,InputId:14410,wid:76
+12-02 22:56:28.878  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 1) return: 0
+12-02 22:56:28.878  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14409, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:28.878  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand len: 1 reason: 1
+12-02 22:56:28.879  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.879  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.879  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] AddInsertCommand MarkDirtyNode 19, reason: 1
+12-02 22:56:28.879  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 0) return: 1
+12-02 22:56:28.879  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] Focus system handled the key event: code:secure_field/action:0
+12-02 22:56:28.879  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14410, consumed: 1,escTrigger: 0, escDown: 0
+12-02 22:56:28.924  1519  1519 I C03912/AceTextInput: [(100000:100000:scope)] after move, handleRect.GetX():457.555084,handleRect.GetY():39.470001
+12-02 22:56:28.924  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] gradientMode = 0 fluidLightMode = 0
+12-02 22:56:28.924  1519  1519 I C01c10/ImsaKit: line: 853, function: OnCursorUpdate,left: 527, top: 1081, height: 61.
+12-02 22:56:28.924  1519  1519 I C01c10/ImsaKit: line: 888, function: OnSelectionChange,IMC size: 16, range: 15/15/16/16.
+12-02 22:56:28.924  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] UpdateCaretInfoToController, left 527.555084, top 1081.470001, width 7.000000, height 61.529999, selectController_ Start 16, end 16
+12-02 22:56:28.924  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] On change previewText, len:0, index:<private>
+12-02 22:56:28.924  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] addedLen=1, removedLen=0
+12-02 22:56:28.926  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.926  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:28.928  1519  1519 W C02805/ClientMsgHandler: [K:U:14411][OnKeyEvent:158] The client receives a key, Fd:42
+12-02 22:56:28.928  1519  1519 I C02805/InputManagerImpl: [K:U:14411][OnKeyEvent:578] id:14411 recv
+12-02 22:56:28.928  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:119,InputId:14411,wid:76
+12-02 22:56:28.930  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] OnKeyEventInteral Node process self: Node TextInput/19handle KeyEvent(secure_field, 1) return: 0
+12-02 22:56:28.930  1519  1694 I C0420c/WMSEvent: DispatchKeyEventCallback: id: 14411, consumed: 0,escTrigger: 0, escDown: 0
+12-02 22:56:30.038  1519  1519 I C02805/InputKeyFlow: [][OnPointerEvent:242] ac: down: 14412
+12-02 22:56:30.038  1519  1519 I C02805/InputKeyFlow: [P:D:14412][OnPointerEvent:645] recv
+12-02 22:56:30.038  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:4,InputId:14412,wid:76,ac:2
+12-02 22:56:30.038  1519  1519 I C03951/InputKeyFlow: [(100000:100000:scope)] ITK Id:14412, fId:10000, T:0, I=0, M=0
+12-02 22:56:30.038  1519  1519 I C03951/InputKeyFlow: [(100000:100000:scope)] ITK Id:14412, TTHNI:fId: 10000{ T: Stack, D: 12 };
+12-02 22:56:30.038  1519  1519 I C03951/InputKeyFlow: [(100000:100000:scope)] ITK Id:14412, TTHRTI: T ClickRecognizer info: { T: Stack };
+12-02 22:56:30.039  1519  1519 I C03919/AceInputTracking: [(100000:100000:scope)] Consumed id:14412, last id:-1
+12-02 22:56:30.039  1519  1519 I C04213/InputKeyFlow: ConsumePointerEventInner: InputId:14412,wid:76,pointId:10000,srcType:2,rect:[0,0,1316,2832],notify:1
+12-02 22:56:30.209  1519  1519 I C02805/InputKeyFlow: [][OnPointerEvent:242] ac: up: 14413
+12-02 22:56:30.209  1519  1519 I C02805/InputKeyFlow: [P:U:14413][OnPointerEvent:645] recv
+12-02 22:56:30.209  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:5,InputId:14413,wid:76,ac:4
+12-02 22:56:30.209  1519  1519 I C03951/InputKeyFlow: [(100000:100000:scope)] ITK Id:14413, fId:10000, T:1, I=0, M=0
+12-02 22:56:30.209  1519  1519 I C0391e/AceGesture: [(100000:100000:scope)] Click try accept
+12-02 22:56:30.209  1519  1519 I C03951/InputKeyFlow: [(100000:100000:scope)] CLK RACC, T: Stack
+12-02 22:56:30.210  1519  1519 I C03919/AceInputTracking: [(100000:100000:scope)] Consumed id:14413, last id:-1
+12-02 22:56:30.210  1519  1519 I C04213/InputKeyFlow: ConsumePointerEventInner: InputId:14413,wid:76,pointId:10000,srcType:2,rect:[0,0,1316,2832],notify:1
+12-02 22:56:30.211  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] Lost focus to view root: Stack
+12-02 22:56:30.211  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] TextField 19 OnBlur
+12-02 22:56:30.211  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] nodeId:[19] TextField reportComponentChangeEvent 16
+12-02 22:56:30.211  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] FocusSwitch end, TextInput/secure_field onBlur, Stack/secure_field onFocus, start: 3, end: 1, update: 0
+12-02 22:56:30.211  1519  1519 I C03933/AceKeyboard: [(100000:100000:scope)] current focus node: (Stack/5). isDynamic: 0
+12-02 22:56:30.211  1519  1519 I C03933/AceKeyboard: [(100000:100000:scope)] FrameNode(Stack/5) notNeedSoftKeyboard.
+12-02 22:56:30.211  1519  1519 I C03933/AceKeyboard: [(100000:100000:scope)] Ime Shown Or Attached, Need to close keyboard
+12-02 22:56:30.211  1519  1519 I C01c10/ImsaKit: line: 487, function: Close,start.
+12-02 22:56:30.211  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] OnDetach
+12-02 22:56:30.212  1519  1694 I C03914/AceTextField: [(-1:100000:singleton)] FinishTextPreview
+12-02 22:56:30.212  1519  1694 I C03914/AceTextField: [(-1:100000:singleton)] SendKeyboardStatus status: 1
+12-02 22:56:30.212  1519  1694 I C03914/AceTextField: [(-1:100000:singleton)] SetKeyboardStatus status: 0
+12-02 22:56:30.213  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] FinishTextPreview
+12-02 22:56:30.213  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] SendKeyboardStatus status: 1
+12-02 22:56:30.213  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] SetKeyboardStatus status: 0
+12-02 22:56:30.213  1519  1519 I C03933/AceKeyboard: [(100000:100000:scope)] PageChange CloseKeyboard FrameNode notNeedSoftKeyboard.
+12-02 22:56:30.215  1519  1519 I C03925/AceRouter: [<private>(<private>)] call pushUrl with mode: 0, url: pages/Index
+12-02 22:56:30.215  1519  1519 I C03925/AceRouter: [(100000:100000:scope)] Page router manager is creating page[2]: url: pages/Index path: pages/Index.js, recoverable: yes, namedRouter: no
+12-02 22:56:30.216  1519  1519 W C03f00/ArkCompiler: [debugger] DebuggerImpl::NotifyScriptParsed: Script already been parsed: url: entry|entry|1.0.0|src/main/ets/pages/Index.ts fileName: /data/storage/el1/bundle/entry/ets/modules.abc
+12-02 22:56:30.216  1519  1694 E C01c10/ImsaKit: line: 1529, function: NotifyPanelStatusInfo,listener is nullptr!
+12-02 22:56:30.216  1519  1694 W C01c10/ImsaKit: line: 1784, function: FinishTextPreview,not bound or listener is nullptr!
+12-02 22:56:30.217  1519  1519 E C03900/Ace: [(100000:100000:scope)] Failed to open libhint2type library /system/lib64/module/hms/core/atomicservicecomponent/libhint2type.z.so, reason: Error loading shared library /system/lib64/module/hms/core/atomicservicecomponent/libhint2type.z.so: No such file or directoryn
+12-02 22:56:30.217  1519  1519 E C03932/AceAutoFill: [(100000:100000:scope)] Load Hint2Type Failed !
+12-02 22:56:30.222  1519  1519 E C03900/Ace: [(100000:100000:scope)] Failed to open libhint2type library /system/lib64/module/hms/core/atomicservicecomponent/libhint2type.z.so, reason: Error loading shared library /system/lib64/module/hms/core/atomicservicecomponent/libhint2type.z.so: No such file or directoryn
+12-02 22:56:30.222  1519  1519 E C03932/AceAutoFill: [(100000:100000:scope)] Load Hint2Type Failed !
+12-02 22:56:30.227  1519  1519 I C04209/WMSImms: GetAvoidAreaByType: win [76 kuiklyohosdemo0] type 0 times 8 area top [0 0 1316 136] 
+12-02 22:56:30.230  1519  1519 I C04209/WMSImms: GetAvoidAreaByType: win [76 kuiklyohosdemo0] type 1 times 9 area top [512 37 292 83] 
+12-02 22:56:30.232  1519  1519 I C04209/WMSImms: GetAvoidAreaByType: win [76 kuiklyohosdemo0] type 4 times 10 area bottom [427 2734 462 98] 
+12-02 22:56:30.232  1519  1519 I C04209/WMSImms: RegisterAvoidAreaChangeListener: win 76
+12-02 22:56:30.232  1519  1519 I C04200/WMS: RegisterListener: [avoidAreaChange, 2]
+12-02 22:56:30.232  1519  1519 I C04200/WMS: OnRegisterWindowCallback: Id=76, type=avoidAreaChange
+12-02 22:56:30.232  1519  1519 I C04200/WMS: RegisterListener: [windowSizeChange, 3]
+12-02 22:56:30.232  1519  1519 I C04200/WMS: OnRegisterWindowCallback: Id=76, type=windowSizeChange
+12-02 22:56:30.232  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] View: page/2 hide
+12-02 22:56:30.232  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] View: page/2 lost focus
+12-02 22:56:30.232  1519  1519 I C03922/AceNavigation: [(100000:100000:scope)] can't find inner navigation
+12-02 22:56:30.233  1519  1668 I C01653/NativePreferences: SaveXmlFile: file:/***/el2/***/Bugl***ence, m:0.
+12-02 22:56:30.234  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] view: page/29 show
+12-02 22:56:30.235  1519  1519 I C03922/AceNavigation: [(100000:100000:scope)] can't find inner navigation
+12-02 22:56:30.239  1519  2356 I C01653/NativePreferences: operator(): notify bugl***cene
+12-02 22:56:30.244  1519  1666 I C01653/NativePreferences: SaveXmlFile: file:/***/el2/***/Bugl***ence, m:0.
+12-02 22:56:30.250  1519  1519 I C03933/AceKeyboard: [(100000:100000:scope)] StageManager FrameNode notNeedSoftKeyboard.
+12-02 22:56:30.250  1519  1519 I C03933/AceKeyboard: [(100000:100000:scope)] Container not SceneBoardWindow.
+12-02 22:56:30.250  1519  1519 I C03933/AceKeyboard: [(100000:100000:scope)] Ime Shown Or Attached, Need to close keyboard
+12-02 22:56:30.250  1519  1519 I C03933/AceKeyboard: [(100000:100000:scope)] PageChange CloseKeyboard FrameNode notNeedSoftKeyboard.
+12-02 22:56:30.250  1519  1519 I C03925/AceRouter: [(100000:100000:scope)] LoadPage Success
+12-02 22:56:30.270  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:30.284  1519  2356 I C01653/NativePreferences: operator(): notify bugl***cene
+12-02 22:56:30.291  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:30.299  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:30.304  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:30.304  1519  1519 I C0420b/WMSKeyboard: transaction: 1, safeHeight: 0, occupied rect: x 0, y 0, w 0, h 0, callingWindowRect: [0 0 1316 2832]
+12-02 22:56:30.305  1519  1519 I C01406/OHOS::RS: BeginSyncTransaction
+12-02 22:56:30.305  1519  1519 I C0420b/WMSKeyboard: OnSizeChange: OccupiedAreaChangeInfo, type: 0, input rect: [0, 0, 0, 0]
+12-02 22:56:30.305  1519  1519 I C03959/AceLayout: [(-2:100000:singleton)] [com.tencent.kuiklyohosdemo][entry][100000]: UpdateViewportConfig Viewport config: size: (1316, 2832) orientation: 0 density: 3.500000 position: (0, 0) transformHint: 0 displayId: 0, windowSizeChangeReason 34, is rsTransaction nullptr 1, updateAvoidAreas size: 5[(0,top [0 0 1316 136] )(1,top [512 37 292 83] )(2,empty)(3,empty)(4,bottom [427 2734 462 98] )], keyboardRect Rect (0.00, 0.00) - [0.00 x 0.00]
+12-02 22:56:30.305  1519  1519 I C04208/WMSLayout: UpdateViewportConfig: Id: 76, reason: 34, windowRect: [0 0 1316 2832], displayOrientation: 0, config[0, 0, 0, 3.500000]
+12-02 22:56:30.305  1519  1519 I C01406/OHOS::RS: CommitSyncTransaction syncId: 6609954668645 syncCount: 0 parentPid: 1539
+12-02 22:56:30.305  1519  1519 I C04209/WMSImms: NotifyAvoidAreaChange: win 76 api 26 type 3 area empty
+12-02 22:56:30.305  1519  1519 I C03959/AceLayout: [(-2:100000:singleton)] [com.tencent.kuiklyohosdemo][entry][100000]: UpdateViewportConfig Viewport config: size: (1316, 2832) orientation: 0 density: 3.500000 position: (0, 0) transformHint: 0 displayId: 0, windowSizeChangeReason 23, is rsTransaction nullptr 1, updateAvoidAreas size: 5[(0,top [0 0 1316 136] )(1,top [512 37 292 83] )(2,empty)(3,empty)(4,bottom [427 2734 462 98] )], keyboardRect Rect (0.00, 0.00) - [0.00 x 0.00]
+12-02 22:56:30.305  1519  1519 I C04208/WMSLayout: UpdateViewportConfig: Id: 76, reason: 23, windowRect: [0 0 1316 2832], displayOrientation: 0, config[0, 0, 0, 3.500000]
+12-02 22:56:30.305  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:30.306  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] input state now is not at previewing text
+12-02 22:56:30.306  1519  1519 I C03914/AceTextField: [(100000:100000:scope)] input state now is not at previewing text
+12-02 22:56:30.307  1519  1519 I C03930/AceAnimation: [(100000:100000:scope)] start pageTransition, from node 2 to 29
+12-02 22:56:30.308  1519  1519 E C02c03/PARAM_WATCHER: Read result failed, code is: 1.
+12-02 22:56:30.308  1519  1519 E C02c03/PARAM_WATCHER: [watcher_manager_kits.cpp:165]Failed to add watcher for persist.rosen.animationtrace.enabled
+12-02 22:56:30.308  1519  1519 E C02c03/PARAM_WATCHER: [watcher_manager_kits.cpp:350]SystemWatchParameter is failed! keyPrefix is:persist.rosen.animationtrace.enabled, errNum is:-1
+12-02 22:56:30.308  1519  1519 E C02c0b/BEGET: [service_watcher.c:83]WatchParameter failed! the errNum is -1
+12-02 22:56:30.309  1519  1519 I C02c03/PARAM_WATCHER: [watcher_manager_kits.cpp:176]Add watcher keyPrefix sys.graphic.openTestModeTrace remoteWatcherId 190 success
+12-02 22:56:30.310  1519  1519 I C03933/AceKeyboard: [(100000:100000:scope)] origin positionY: 1042.000000, height 185.000000
+12-02 22:56:30.310  1519  1519 I C03933/AceKeyboard: [(100000:100000:scope)] use origin arg from the window
+12-02 22:56:30.310  1519  1519 I C03933/AceKeyboard: [(100000:100000:scope)] keyboardHeight: 0.000000, positionY: 1042.000000, textHeight: 185.000000, rootSize.Height() 2832.000000 adjust: 0.000000 final calculate keyboard offset is 0.000000
+12-02 22:56:30.311  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:30.312  1519  1519 W C0390d/AceOverlay: [(100000:100000:scope)] failed to get foldCreaseRegion
+12-02 22:56:30.312  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] Request focus on focusView: page/29.
+12-02 22:56:30.312  1519  1519 I C0391c/AceFocus: [(100000:100000:scope)] FocusSwitch end, Stack/secure_field onBlur, Stack/secure_field onFocus, start: 2, end: 1, update: 2
+12-02 22:56:30.312  1519  1519 I C03933/AceKeyboard: [(100000:100000:scope)] current focus node: (Stack/32). isDynamic: 0
+12-02 22:56:30.315  1519  1519 I C03933/AceKeyboard: [(100000:100000:scope)] FrameNode(Stack/32) notNeedSoftKeyboard.
+12-02 22:56:30.315  1519  1519 I C03933/AceKeyboard: [(100000:100000:scope)] Ime Shown Or Attached, Need to close keyboard
+12-02 22:56:30.317  1519  1519 I C03933/AceKeyboard: [(100000:100000:scope)] PageChange CloseKeyboard FrameNode notNeedSoftKeyboard.
+12-02 22:56:30.319  1519  1519 I A03d00/JSAPP: --KuiklyRenderView onInit--
+12-02 22:56:30.319  1519  1519 I A03d00/JSAPP: --KuiklyRenderView onInitCoreStart--
+12-02 22:56:30.319  1519  1519 I A03d00/JSAPP: --KuiklyRenderView onInitContextStart--
+12-02 22:56:30.319  1519  1519 I A03d00/JSAPP: --KuiklyRenderView onInitContextFinish--
+12-02 22:56:30.319  1519  1519 I A03d00/JSAPP: --KuiklyRenderView onCreateInstanceStart--
+12-02 22:56:30.326  1519  1519 I A03d00/JSAPP: --KuiklyRenderView onCreateInstanceFinish--
+12-02 22:56:30.329  1519  1519 W C03926/AceTheme: [(100000:100000:scope)] style 125829872 not contains scroll_bar_pattern!
+12-02 22:56:30.331  1519  1519 I A03d00/JSAPP: --KuiklyRenderView onFirstFramePaint--
+12-02 22:56:30.334  1519  1519 I A03d00/JSAPP: --KuiklyRenderView onInitCoreFinish--
+12-02 22:56:30.334  1519  1519 I A01234/KRRender: cost time first screen: 15
+12-02 22:56:30.335  1519  1519 I C02d66/Hiview-PerfMonitor: ProcessJank: JankFrameMonitor::ProcessJank jank >= threshold
+12-02 22:56:30.336  1519  1519 I A01234/LaunchMonitor: OnPageCreateFinish
+12-02 22:56:30.337  1519  1709 I A01234/ListViewDemoPage: [KLog][ListViewDemoPage]:LaunchData(
+12-02 22:56:30.337  1519  1709 I A01234/ListViewDemoPage:    firstPaintCost=105 
+12-02 22:56:30.337  1519  1709 I A01234/ListViewDemoPage:    initViewCost=93, 
+12-02 22:56:30.337  1519  1709 I A01234/ListViewDemoPage:    preloadClassCost=0, 
+12-02 22:56:30.337  1519  1709 I A01234/ListViewDemoPage:    fetchContextCodeCost=0, 
+12-02 22:56:30.337  1519  1709 I A01234/ListViewDemoPage:    initRenderCoreCost=15, 
+12-02 22:56:30.337  1519  1709 I A01234/ListViewDemoPage:    initRenderContextCost=0, 
+12-02 22:56:30.337  1519  1709 I A01234/ListViewDemoPage:    createInstanceCost=7, 
+12-02 22:56:30.337  1519  1709 I A01234/ListViewDemoPage:    newPageCost=0, 
+12-02 22:56:30.337  1519  1709 I A01234/ListViewDemoPage:    onCreatePageCost=7, 
+12-02 22:56:30.337  1519  1709 I A01234/ListViewDemoPage:    pageBuildCost=2, 
+12-02 22:56:30.337  1519  1709 I A01234/ListViewDemoPage:    pageLayoutCost=5, 
+12-02 22:56:30.337  1519  1709 I A01234/ListViewDemoPage:    renderCost=5, 
+12-02 22:56:30.337  1519  1709 I A01234/ListViewDemoPage: )
+12-02 22:56:30.340  1519  1519 E C01408/Text: RecordDifferentPthreadCall: New pthread access paragraph builder, old 546608761088, caller Paint
+12-02 22:56:30.340  1519  1519 E C01408/Text: RecordDifferentPthreadCall: New pthread access paragraph builder, old 546608761088, caller Paint
+12-02 22:56:30.340  1519  1519 E C01408/Text: RecordDifferentPthreadCall: New pthread access paragraph builder, old 546608761088, caller Paint
+12-02 22:56:30.342  1519  2302 I C02b61/ImageCode: ImageSource::UpdateXmageCoordinatesFromExif cost 7 us
+12-02 22:56:30.343  1519  2302 I C02b61/ImageSource: CreatePixelMap success, id:1796223390342094,dSize:0,0,sSize:11,18,dHdr:1,sHdr:1,memType:2,cost 784 us
+12-02 22:56:30.343  1519  2302 E C02b61/PixelMap: set ashmem name failed
+12-02 22:56:30.343  1519  1519 E C02b61/PixelMap: set ashmem name failed
+12-02 22:56:30.914  1519  1519 I C03930/AceAnimation: [(100000:100000:scope)] pageTransition in finish, nodeId:29
+12-02 22:56:30.914  1519  1519 I C03925/AceRouter: [(100000:100000:scope)] pages/Index finish inPage transition.
+12-02 22:56:30.914  1519  1519 I C03925/AceRouter: [(100000:100000:scope)] pages/Index finish out page transition.
+12-02 22:56:32.378  1519  1519 I C01406/OHOS::RS: [RenderAnimation] Id: 6524055322629 SetExpectedFrameRateRange{0, 90, 15}
+12-02 22:56:32.460  1519  1519 E C02c03/PARAM_WATCHER: Read result failed, code is: 1.
+12-02 22:56:32.460  1519  1519 E C02c03/PARAM_WATCHER: [watcher_manager_kits.cpp:165]Failed to add watcher for persist.rosen.animationtrace.enabled
+12-02 22:56:32.460  1519  1519 E C02c03/PARAM_WATCHER: [watcher_manager_kits.cpp:350]SystemWatchParameter is failed! keyPrefix is:persist.rosen.animationtrace.enabled, errNum is:-1
+12-02 22:56:32.460  1519  1519 E C02c0b/BEGET: [service_watcher.c:83]WatchParameter failed! the errNum is -1
+12-02 22:56:32.460  1519  1519 E C02c03/PARAM_WATCHER: [watcher_manager_kits.cpp:170]Failed to add callback for sys.graphic.openTestModeTrace 
+12-02 22:56:32.460  1519  1519 E C02c03/PARAM_WATCHER: [watcher_manager_kits.cpp:350]SystemWatchParameter is failed! keyPrefix is:sys.graphic.openTestModeTrace, errNum is:110
+12-02 22:56:32.460  1519  1519 E C02c0b/BEGET: [service_watcher.c:83]WatchParameter failed! the errNum is 110
+12-02 22:56:33.371  1519  1667 I C01653/NativePreferences: SaveXmlFile: file:/***/el2/***/Bugl***ence, m:0.
+12-02 22:56:33.394  1519  2418 I C01653/NativePreferences: operator(): notify max_***main
+12-02 22:56:33.401  1519  2418 I C01653/NativePreferences: operator(): notify fg_m***main
+12-02 22:56:33.408  1519  2418 I C01653/NativePreferences: operator(): notify max_***main
+12-02 22:56:33.409  1519  2418 I C01653/NativePreferences: operator(): notify max_***main
+12-02 22:56:33.410  1519  2418 I C01653/NativePreferences: operator(): notify fg_m***main
+12-02 22:56:33.419  1519  2418 I C01653/NativePreferences: operator(): notify fg_m***main
+12-02 22:56:34.572  1519  1519 I C02805/InputKeyFlow: [][OnPointerEvent:242] ac: down: 14414
+12-02 22:56:34.572  1519  1519 I C02805/InputKeyFlow: [P:D:14414][OnPointerEvent:645] recv
+12-02 22:56:34.572  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:6,InputId:14414,wid:76,ac:2
+12-02 22:56:34.572  1519  1519 I C03951/InputKeyFlow: [(100000:100000:scope)] ITK Id:14414, fId:10000, T:0, I=0, M=0
+12-02 22:56:34.574  1519  1519 I C03951/InputKeyFlow: [(100000:100000:scope)] ITK Id:14414, TTHNI:fId: 10000{ T: Scroll, D: 12 };
+12-02 22:56:34.574  1519  1519 I C03951/InputKeyFlow: [(100000:100000:scope)] ITK Id:14414, TTHRTI: T ClickRecognizer info: { T: Scroll };T PanRecognizer info: { T: Scroll };
+12-02 22:56:34.574  1519  1519 I C0394b/AceScrollBar: [(100000:100000:scope)] inner scrollBar touch down, panDirection: 0
+12-02 22:56:34.575  1519  1519 I C03919/AceInputTracking: [(100000:100000:scope)] Consumed id:14414, last id:-1
+12-02 22:56:34.575  1519  1519 I C04213/InputKeyFlow: ConsumePointerEventInner: InputId:14414,wid:76,pointId:10000,srcType:2,rect:[0,0,1316,2832],notify:1
+12-02 22:56:34.576  1519  1699 I C0390d/AceOverlay: [(-1:100000:singleton)] RVS_ENABLE_CHECK Result: 0
+12-02 22:56:34.643  1519  1519 I C02d66/Hiview-PerfMonitor: ProcessJank: JankFrameMonitor::ProcessJank jank >= threshold
+12-02 22:56:34.694  1519  1519 I C02805/InputKeyFlow: [][OnPointerEvent:242] ac: up: 14415
+12-02 22:56:34.694  1519  1519 I C02805/InputKeyFlow: [P:U:14415][OnPointerEvent:645] recv
+12-02 22:56:34.694  1519  1519 I C04213/InputKeyFlow: HandleInputEvent: eid:7,InputId:14415,wid:76,ac:4
+12-02 22:56:34.697  1519  1519 I C03951/InputKeyFlow: [(100000:100000:scope)] ITK Id:14415, fId:10000, T:1, I=0, M=0
+12-02 22:56:34.698  1519  1519 I C0391e/AceGesture: [(100000:100000:scope)] Click try accept
+12-02 22:56:34.698  1519  1519 I C0390b/AceScrollable: [(100000:100000:scope)] Scrollable GestureJudge:0, 0
+12-02 22:56:34.698  1519  1519 I C0391e/AceGesture: [(100000:100000:scope)] Click gesture judge reject
+12-02 22:56:34.699  1519  1519 I C03919/AceInputTracking: [(100000:100000:scope)] Consumed id:14415, last id:-1
+12-02 22:56:34.699  1519  1519 I C04213/InputKeyFlow: ConsumePointerEventInner: InputId:14415,wid:76,pointId:10000,srcType:2,rect:[0,0,1316,2832],notify:1

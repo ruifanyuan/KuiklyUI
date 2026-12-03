@@ -1,0 +1,14 @@
+[package]
+name = "kr-modules"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+kr-ffi.workspace = true
+kr-json.workspace = true
+kr-core.workspace = true
+kr-codec.workspace = true
+kr-datetime.workspace = true
+kr-thread.workspace = true
+kr-perf.workspace = true
+libc.workspace = true

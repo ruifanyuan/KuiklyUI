@@ -1,0 +1,10 @@
+[package]
+name = "kr-core"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+kr-ffi.workspace = true
+kr-json.workspace = true
+kr-thread.workspace = true
+kr-codec.workspace = true

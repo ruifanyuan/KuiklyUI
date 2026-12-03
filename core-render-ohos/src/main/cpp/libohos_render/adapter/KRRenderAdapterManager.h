@@ -19,7 +19,9 @@
 #include <hilog/log.h>
 #include <string>
 #include "libohos_render/expand/components/image/KRImageLoadOption.h"
-#include "libohos_render/foundation/KRCommon.h"
+
+// `LogLevel` is the hilog `LogType` typedef (LOG_DEBUG = 3, LOG_INFO = 4,
+// LOG_ERROR = 6): the values the Rust log module passes.
 
 class IKRColorParseAdapter {
  public:
@@ -47,7 +49,6 @@ class IKRImageAdapter {
 
 class KRRenderAdapterManager {
  public:
-    void OnFatalException(const KRAnyValue &instance_id, const std::string &stack);
     void Log(const LogLevel &log_level, const std::string &tag, const std::string &msg);
 
     static KRRenderAdapterManager &GetInstance();
@@ -82,8 +83,6 @@ class KRRenderAdapterManager {
     void LogInfo(const std::string &tag, const std::string &msg);
     void LogDebug(const std::string &tag, const std::string &msg);
     void LogError(const std::string &tag, const std::string &msg);
-    void CallArkTsExceptionModule(const KRAnyValue &instance_id, const std::string &method_name,
-                                  const std::string &stack);
 };
 
 #endif  // CORE_RENDER_OHOS_KRRenderAdapterManager_H

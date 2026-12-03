@@ -2,7 +2,7 @@
  * Tencent is pleased to support the open source community by making KuiklyUI
  * available.
  * Copyright (C) 2025 Tencent. All rights reserved.
- * Licensed under the License of KuiklyUI;
+ * Licensed under the KuiklyUI License;
  * you may not use this file except in compliance with the License.
  * You may obtain a copy of the License at
  * https://github.com/Tencent-TDS/KuiklyUI/blob/main/LICENSE
@@ -13,39 +13,30 @@
  * limitations under the License.
  */
 
+// S2 public C API backends that stay C++: the adapter registrations (image,
+// log, color, font) and the text post processor. The module registration
+// (`KRRenderModuleRegister*`, `KRRenderModuleDoCallback`, ...) and the view
+// prop handlers (`KRRenderViewSetExternalPropHandler*`,
+// `KRRenderViewGetNodeHandle`) are exported by Rust
+// (kuikly_rust/src/bridge/{capi_modules,external}.rs) with the same names
+// and signatures.
+
 #include "libohos_render/api/include/Kuikly/Kuikly.h"
 
 #include <cstdint>
-#include <hilog/log.h>
 #include <mutex>
-#include <unordered_map>
-#include <unordered_set>
+#include <string>
+#include <vector>
 
-#include "KRAnyDataInternal.h"
 #include "KRTextPostProcessor.h"
+#include "libohos_render/adapter/KRRenderAdapterManager.h"
+#include "libohos_render/bridge/kr_bridge.h"
+#include "libohos_render/bridge/kr_cpp_richtext.h"
 #include "libohos_render/expand/components/image/KRImageAdapterManager.h"
-#include "libohos_render/expand/components/richtext/KRFontAdapterManager.h"
-#include "libohos_render/export/IKRRenderModuleExport.h"
-#include "libohos_render/export/IKRRenderViewExport.h"
 
 #ifdef __cplusplus
 extern "C" {
 #endif
-
-struct KRRenderModuleCallbackContextData {
-    std::weak_ptr<IKRRenderModuleExport> module_;
-    KRRenderCallback cb_;
-    bool keepCallbackAlive_;
-    KRRenderModuleCallbackContextData(std::weak_ptr<IKRRenderModuleExport> module,
-        KRRenderCallback cb,
-        bool keepCallbackAlive): module_(module), cb_(cb), keepCallbackAlive_(keepCallbackAlive){
-        // blank
-    }
-    ~KRRenderModuleCallbackContextData(){
-        module_.reset();
-        cb_ = nullptr;
-    }
-};
 
 // 不透明 builder 结构体定义。内存所有权细节见 Kuikly.h 头注释。
 // 仅在 KRTextPostProcessorAdapter 回调期间作为栈对象存在，回调返回后立即析构，
@@ -59,185 +50,23 @@ struct KRTextProcessedResultBuilder_ {
 #endif
 
 namespace {
-class KRForwardRenderModule : public IKRRenderModuleExport {
- public:
-    KRForwardRenderModule(const std::string &moduleName,
-                            KRRenderModuleOnConstruct onConstruct,
-                            KRRenderModuleOnDestruct  onDestruct,
-                            KRRenderModuleCallMethod  onCallMethod,
-                            KRRenderModuleCallMethodV2  onCallMethodV2,
-                            void *userData)
-        : moduleName_(moduleName), userData_(userData),
-          onConstruct_(onConstruct), onDestruct_(onDestruct), onCallMethod_(onCallMethod), onCallMethodV2_(onCallMethodV2) {
-        if (onConstruct) {
-            moduleInstance_ = onConstruct(moduleName.c_str());
-        }else{
-            moduleInstance_ = nullptr;
-        }
-    }
-    ~KRForwardRenderModule() {
-        if (onDestruct_) {
-            onDestruct_(moduleInstance_);
-        }
-        std::for_each(module_callbacks_.begin(), module_callbacks_.end(), [this /* non-escaping lambda, safe*/](auto item) {
-            RemoveCallbackContext(item);
-            FreeCallbackContext(item); 
-        });
-    }
-
-    KRAnyValue CallMethod(bool sync, const std::string &method, KRAnyValue params,
-                          const KRRenderCallback &callback, bool callback_keep_alive) override {
-        if (onCallMethodV2_) {
-            std::string paramStr = params->toString();
-            // create a callback context
-            struct KRRenderModuleCallbackContextData *cbData = AllocCallbackContext(shared_from_this(), callback, callback_keep_alive);
-            {
-                std::lock_guard<std::mutex> guard(module_callback_mutex_);
-                module_callbacks_.insert(cbData);
-            }
-            
-            struct KRAnyDataInternal anyDataInternal;
-            anyDataInternal.anyValue = params;
-            auto val = onCallMethodV2_(moduleInstance_, moduleName_.c_str(), sync, method.c_str(), &anyDataInternal, (KRRenderModuleCallbackContext)cbData);
-
-            if (val) {
-                KRAnyDataInternal* internal = static_cast<KRAnyDataInternal*>(val);
-                KRAnyValue v = internal->anyValue;
-                KRAnyDataDestroy(val);
-                return v;
-            }
-
-            return KRRenderValue::Make();
-        } else if (onCallMethod_) {
-            std::string paramStr = params->toString();
-            // create a callback context
-            struct KRRenderModuleCallbackContextData *cbData = AllocCallbackContext(shared_from_this(), callback, callback_keep_alive);
-            {
-                std::lock_guard<std::mutex> guard(module_callback_mutex_);
-                module_callbacks_.insert(cbData);
-            }
-            
-            struct KRAnyDataInternal anyDataInternal;
-            anyDataInternal.anyValue = params;
-            auto val = onCallMethod_(moduleInstance_, moduleName_.c_str(), sync, method.c_str(), &anyDataInternal, (KRRenderModuleCallbackContext)cbData);
-            
-            if(val.res){
-                auto value = KRRenderValue::MakeUTF16(val.res);
-                if(val.free){
-                    val.free((void*)val.res);
-                }
-                
-                return value;
-            }
-            return KRRenderValue::Make();
-        }
-        return nullptr;
-    }
-
-    void DoCallback(KRRenderModuleCallbackContext context, const char *data) {
-        // Note: avoid dangling pointer by look up through a set instead of directly casting context to KRRenderModuleCallbackContextData
-        KRRenderModuleCallbackContextData *callbackContextData = FindCallbackContext(context);
-        if (callbackContextData && callbackContextData->cb_) {
-            callbackContextData->cb_(KRRenderValue::MakeUTF16(data));
-            if(!callbackContextData->keepCallbackAlive_){
-                callbackContextData->cb_ = nullptr;
-                RemoveCallbackContext(context);
-                FreeCallbackContext(callbackContextData);
-                // erase from instance
-                std::lock_guard<std::mutex> guard(module_callback_mutex_);
-                module_callbacks_.erase(context);
-            }
-        }
-    }
-
-    static std::shared_ptr<KRForwardRenderModule> GetModuleWithCallbackContext(KRRenderModuleCallbackContext context) {
-        if (context == nullptr) {
-            return nullptr;
-        }
-        std::lock_guard<std::mutex> guard(g_callback_mutex_);
-        auto it = g_callbacks_.find(context);
-        if (it != g_callbacks_.end()) {
-            if(auto module = (*it)->module_.lock()){
-                return std::dynamic_pointer_cast<KRForwardRenderModule>(module);
-            }
-        }
-        return nullptr;
-    }
- private:
-    static struct KRRenderModuleCallbackContextData *AllocCallbackContext(std::weak_ptr<IKRRenderModuleExport> module,
-                                                                   const KRRenderCallback &callback,
-        bool keepCallbackAlive) {
-        struct KRRenderModuleCallbackContextData *cbData = new KRRenderModuleCallbackContextData(module, callback, keepCallbackAlive);
-        std::lock_guard<std::mutex> guard(g_callback_mutex_);
-        g_callbacks_.insert(cbData);
-        return cbData;
-    }
-    static struct KRRenderModuleCallbackContextData *FindCallbackContext(KRRenderModuleCallbackContext context) {
-        if (context == nullptr) {
-            return nullptr;
-        }
-        KRRenderModuleCallbackContextData *result = nullptr;
-        std::lock_guard<std::mutex> guard(g_callback_mutex_);
-        auto it = g_callbacks_.find(context);
-        if (it != g_callbacks_.end()) {
-            result = *it;
-        }
-        return result;
-    }
-    static struct KRRenderModuleCallbackContextData *RemoveCallbackContext(KRRenderModuleCallbackContext context) {
-        if (context == nullptr) {
-            return nullptr;
-        }
-        KRRenderModuleCallbackContextData *result = nullptr;
-        std::lock_guard<std::mutex> guard(g_callback_mutex_);
-        auto it = g_callbacks_.find(context);
-        if (it != g_callbacks_.end()) {
-            result = *it;
-            g_callbacks_.erase(it);
-        }
-        return result;
-    }
-    
-    static void FreeCallbackContext(struct KRRenderModuleCallbackContextData *context) {
-        if (context == nullptr) {
-            return;
-        }
-        delete context;
-    }
-
-    std::string moduleName_;
-    KRRenderModuleOnConstruct onConstruct_;
-    KRRenderModuleOnDestruct onDestruct_;
-    KRRenderModuleCallMethod onCallMethod_;
-    KRRenderModuleCallMethodV2 onCallMethodV2_;
-    void *userData_;
-    void *moduleInstance_;
-    std::unordered_set<struct KRRenderModuleCallbackContextData *> module_callbacks_;
-    std::mutex module_callback_mutex_;
-    
-    static std::unordered_set<struct KRRenderModuleCallbackContextData *> g_callbacks_;
-    static std::mutex g_callback_mutex_;
-};
-
-std::unordered_set<struct KRRenderModuleCallbackContextData *> KRForwardRenderModule::g_callbacks_;
-std::mutex KRForwardRenderModule::g_callback_mutex_;
 
 class BridgeLogAdapter : public IKRLogAdapter {
  public:
     explicit BridgeLogAdapter(KRLogAdapter adapter) : adapter_(adapter) {
         // blank
     }
-    void LogInfo(const std::string &tag, const std::string &msg) {
+    void LogInfo(const std::string &tag, const std::string &msg) override {
         if (adapter_) {
             adapter_(KRLogLevelInfo, tag.c_str(), msg.c_str());
         }
     }
-    void LogDebug(const std::string &tag, const std::string &msg) {
+    void LogDebug(const std::string &tag, const std::string &msg) override {
         if (adapter_) {
             adapter_(KRLogLevelDebug, tag.c_str(), msg.c_str());
         }
     }
-    void LogError(const std::string &tag, const std::string &msg) {
+    void LogError(const std::string &tag, const std::string &msg) override {
         if (adapter_) {
             adapter_(KRLogLevelError, tag.c_str(), msg.c_str());
         }
@@ -253,111 +82,52 @@ class BridgeLogAdapter : public IKRLogAdapter {
 extern "C" {
 #endif
 
-void KRRenderModuleDoCallback(KRRenderModuleCallbackContext context, const char *data) {
-    if (!context) {
-        return;
-    }
-    if (auto forwardRenderModule = KRForwardRenderModule::GetModuleWithCallbackContext(context)) {
-        forwardRenderModule->DoCallback(context, data);
-    }
-}
-
-ArkUI_NodeHandle KRRenderModuleGetViewWithTag(KRRenderModuleCallbackContext context, int tag) {
-    if (!context) {
-        return nullptr;
-    }
-    if (auto renderModule = KRForwardRenderModule::GetModuleWithCallbackContext(context)) {
-        if (auto rootView = renderModule->GetRootView().lock()) {
-            if (std::shared_ptr<IKRRenderViewExport> view = rootView->GetView(tag)) {
-                return view->GetNode();
-            }
-        }
-    }
-    return nullptr;
-}
-
-const char* KRRenderModuleGetInstanceID(KRRenderModuleCallbackContext context) {
-    if (!context) {
-        return nullptr;
-    }
-    if (auto forwardRenderModule = KRForwardRenderModule::GetModuleWithCallbackContext(context)) {
-        return forwardRenderModule->GetInstanceId().c_str();
-    }
-    return nullptr;
-}
-
-void KRRenderModuleRegister(const char *moduleName,
-                            KRRenderModuleOnConstruct onConstruct,
-                            KRRenderModuleOnDestruct  onDestruct,
-                            KRRenderModuleCallMethod  onCallMethod,
-                            void *userData) {
-    std::string name = moduleName;
-    IKRRenderModuleExport::RegisterModuleCreator(moduleName, [onConstruct, onDestruct, onCallMethod, userData, name]() {
-        return std::make_shared<KRForwardRenderModule>(name, onConstruct, onDestruct, onCallMethod, nullptr, userData);
-    });
-}
-
-void KRRenderModuleRegisterV2(const char *moduleName,
-                            KRRenderModuleOnConstruct onConstruct,
-                            KRRenderModuleOnDestruct  onDestruct,
-                            KRRenderModuleCallMethodV2  onCallMethod,
-                            void *userData) {
-    std::string name = moduleName;
-    IKRRenderModuleExport::RegisterModuleCreator(moduleName, [onConstruct, onDestruct, onCallMethod, userData, name]() {
-        return std::make_shared<KRForwardRenderModule>(name, onConstruct, onDestruct, nullptr, onCallMethod, userData);
-    });
-}
-
 void KRRegisterFontAdapter(KRFontAdapter adapter, const char *fontFamily) {
-    KRFontAdapterManager::GetInstance()->RegisterFontAdapter(adapter, fontFamily);
+    kr_bridge::RegisterFontAdapter(adapter, fontFamily);
 }
 
 void KRRegisterImageAdapter(KRImageAdapter adapter) {
     KRImageAdapterManager::GetInstance()->RegisterImageAdapter(adapter);
 }
+
 void KRRegisterImageAdapterV2(KRImageAdapterV2 adapter) {
     KRImageAdapterManager::GetInstance()->RegisterImageAdapterV2(adapter);
 }
+
 // 新增适配器 ImageAdapterV3
 void KRRegisterImageAdapterV3(KRImageAdapterV3 adapter) {
     KRImageAdapterManager::GetInstance()->RegisterImageAdapterV3(adapter);
 }
 
-
-int KRLogLevelInfo = LogLevel::LOG_INFO;
-int KRLogLevelDebug = LogLevel::LOG_DEBUG;
-int KRLogLevelError = LogLevel::LOG_ERROR;
-
+// KRLogLevelInfo / KRLogLevelDebug / KRLogLevelError are exported by Rust
+// (crates/kuikly_rust/src/bridge/knative.rs) as read-only data symbols.
 void KRRegisterLogAdapter(KRLogAdapter adapter) {
     auto bridge = std::make_shared<BridgeLogAdapter>(adapter);
     KRRenderAdapterManager::GetInstance().RegisterLogAdapter(std::dynamic_pointer_cast<IKRLogAdapter>(bridge));
 }
-    
-void KRRegisterColorAdapter(KRColorAdapterParseColor adapter){
+
+void KRRegisterColorAdapter(KRColorAdapterParseColor adapter) {
     class BridgedColorParseAdapter : public IKRColorParseAdapter {
      public:
-        BridgedColorParseAdapter(KRColorAdapterParseColor parser): parser_(parser){
+        explicit BridgedColorParseAdapter(KRColorAdapterParseColor parser) : parser_(parser) {
             // blank
         }
-        std::int64_t GetHexColor(const std::string &colorStr) override{
+        std::int64_t GetHexColor(const std::string &colorStr) override {
             return parser_ ? parser_(colorStr.c_str()) : 0;
         }
-    private:
+
+     private:
         KRColorAdapterParseColor parser_;
     };
-    if(adapter){
-        KRRenderAdapterManager::GetInstance().RegisterColorAdapter(std::make_shared<BridgedColorParseAdapter>(adapter));        
-    }else{
+    if (adapter) {
+        KRRenderAdapterManager::GetInstance().RegisterColorAdapter(
+            std::make_shared<BridgedColorParseAdapter>(adapter));
+    } else {
         KRRenderAdapterManager::GetInstance().RegisterColorAdapter(nullptr);
     }
 }
 
-// API for troubleshooting view reuse issue
-int g_kuikly_disable_view_reuse = 0;
-void KRDisableViewReuse(){
-    g_kuikly_disable_view_reuse = 1;
-}
-
+// KRDisableViewReuse() and the flag it sets are owned by Rust.
 // =====================================================================
 // Text Post Processor Adapter implementation
 // =====================================================================
@@ -368,6 +138,7 @@ std::mutex &TextPostProcessorMutex() {
     static std::mutex m;
     return m;
 }
+
 KRTextPostProcessorAdapter &TextPostProcessorAdapterSlot() {
     static KRTextPostProcessorAdapter adapter = nullptr;
     return adapter;
@@ -379,8 +150,7 @@ void KRRegisterTextPostProcessorAdapter(KRTextPostProcessorAdapter adapter) {
     TextPostProcessorAdapterSlot() = adapter;
 }
 
-void KRTextProcessedResultAppendTextSpan(KRTextProcessedResultBuilder builder,
-                                         const char *text) {
+void KRTextProcessedResultAppendTextSpan(KRTextProcessedResultBuilder builder, const char *text) {
     if (!builder || !text) {
         return;
     }
@@ -390,9 +160,7 @@ void KRTextProcessedResultAppendTextSpan(KRTextProcessedResultBuilder builder,
     builder->spans.push_back(std::move(span));
 }
 
-void KRTextProcessedResultAppendImageSpan(KRTextProcessedResultBuilder builder,
-                                          const char *src,
-                                          float width,
+void KRTextProcessedResultAppendImageSpan(KRTextProcessedResultBuilder builder, const char *src, float width,
                                           float height) {
     if (!builder || !src || src[0] == '\0') {
         return;
@@ -406,11 +174,8 @@ void KRTextProcessedResultAppendImageSpan(KRTextProcessedResultBuilder builder,
     builder->spans.push_back(std::move(span));
 }
 
-void KRTextProcessedResultAppendImageSpanWithRaw(KRTextProcessedResultBuilder builder,
-                                                 const char *src,
-                                                 const char *raw_literal,
-                                                 float width,
-                                                 float height) {
+void KRTextProcessedResultAppendImageSpanWithRaw(KRTextProcessedResultBuilder builder, const char *src,
+                                                 const char *raw_literal, float width, float height) {
     if (!builder || !src || src[0] == '\0') {
         return;
     }
@@ -425,6 +190,7 @@ void KRTextProcessedResultAppendImageSpanWithRaw(KRTextProcessedResultBuilder bu
     span.height = height;
     builder->spans.push_back(std::move(span));
 }
+
 #ifdef __cplusplus
 }
 #endif
@@ -432,8 +198,8 @@ void KRTextProcessedResultAppendImageSpanWithRaw(KRTextProcessedResultBuilder bu
 // SDK 内部派发桥（仅供 core-render-ohos 内部调用，定义在 namespace 内、不在 extern "C" 块）。
 namespace kuikly {
 namespace text {
-bool RunTextPostProcessor(const std::string &name,
-                          const std::string &text,
+
+bool RunTextPostProcessor(const std::string &name, const std::string &text,
                           std::vector<KRTextPostProcessSpan> &out_spans) {
     KRTextPostProcessorAdapter adapter = nullptr;
     {
@@ -453,5 +219,6 @@ bool RunTextPostProcessor(const std::string &name,
     out_spans = std::move(builder.spans);
     return true;
 }
+
 }  // namespace text
 }  // namespace kuikly

@@ -1,0 +1,6 @@
+[package]
+name = "kr-datetime"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]

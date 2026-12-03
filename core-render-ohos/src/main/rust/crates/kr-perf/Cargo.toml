@@ -1,0 +1,8 @@
+[package]
+name = "kr-perf"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+kr-ffi.workspace = true
+kr-json.workspace = true

@@ -130,6 +130,17 @@ const uint16_t *KRJSONGetStringUTF16(KRJSON value, size_t *out_units) {
 const uint8_t *KRJSONGetBytes(KRJSON value, size_t *out_len) {
     return kjson::GetBytes(value, out_len);
 }
+KRJSON KRJSONNewOpaque(const void *a, const void *b) {
+    return kjson::NewOpaque(a, b);
+}
+bool KRJSONGetOpaque(KRJSON value, const void **a, const void **b) {
+    return kjson::GetOpaque(value, a, b);
+}
+bool KRJSONIsOpaque(KRJSON value) {
+    const void *a = nullptr;
+    const void *b = nullptr;
+    return kjson::GetOpaque(value, &a, &b);
+}
 
 size_t KRJSONGetSize(KRJSON value) {
     return kjson::GetSize(value);

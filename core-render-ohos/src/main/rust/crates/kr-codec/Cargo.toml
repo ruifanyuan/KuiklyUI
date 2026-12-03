@@ -1,0 +1,9 @@
+[package]
+name = "kr-codec"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+base64 = "0.22"
+md-5 = "0.10"
+sha2 = "0.10"
